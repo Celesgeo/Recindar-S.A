@@ -1,0 +1,6 @@
+# Colocar aquí los videos MP4 de proceso:
+# - planta-transformacion.mp4
+# - proceso-transformacion.mp4
+# - maquinaria-procesamiento.mp4
+#
+# Luego marcar available: true en src/data/process.ts

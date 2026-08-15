@@ -1,0 +1,213 @@
+@import "tailwindcss";
+
+:root {
+  --shadow-soft: 0 18px 50px rgba(7, 31, 40, 0.12);
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --color-line: rgba(11, 47, 60, 0.12);
+}
+
+@theme {
+  --color-white: #ffffff;
+  --color-off: #f3f6f7;
+  --color-mist: #e7eef1;
+  --color-cyan: #3f9bb8;
+  --color-cyan-soft: #6bb6cb;
+  --color-petrol: #0b2f3c;
+  --color-petrol-deep: #071f28;
+  --color-green: #2f6a52;
+  --color-green-soft: #3f8466;
+  --color-gold: #b8923f;
+  --color-gold-soft: #d4b56a;
+  --color-ink: #122028;
+  --color-muted: #5b6b74;
+  --font-display: var(--font-syne), "Arial Narrow", sans-serif;
+  --font-body: var(--font-source), "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--color-ink);
+  background: var(--color-white);
+  font-family: var(--font-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-cyan) 35%, white);
+  color: var(--color-petrol-deep);
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Header blanco visible — botones de menú tipo “pastilla” */
+.site-header {
+  background: #ffffff !important;
+  color: #071f28 !important;
+}
+
+.site-header a {
+  text-decoration: none !important;
+}
+
+.site-header-nav a:hover {
+  background: #e7eef1 !important;
+  color: #0b2f3c !important;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  font-weight: 700;
+}
+
+.container-page {
+  width: min(1180px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.container-wide {
+  width: min(1320px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-cyan);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 1.4rem;
+  height: 1px;
+  background: var(--color-gold);
+}
+
+.section-pad {
+  padding-block: clamp(4rem, 8vw, 7rem);
+}
+
+.surface-petrol {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(63, 155, 184, 0.18), transparent 36%),
+    radial-gradient(circle at 88% 10%, rgba(184, 146, 63, 0.12), transparent 28%),
+    linear-gradient(160deg, var(--color-petrol-deep), var(--color-petrol));
+  color: white;
+}
+
+.surface-off {
+  background:
+    linear-gradient(180deg, rgba(243, 246, 247, 0.95), rgba(231, 238, 241, 0.75)),
+    repeating-linear-gradient(
+      -12deg,
+      transparent,
+      transparent 18px,
+      rgba(11, 47, 60, 0.015) 18px,
+      rgba(11, 47, 60, 0.015) 19px
+    );
+}
+
+.grain::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  opacity: 0.08;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.4) 0.5px, transparent 0.7px),
+    radial-gradient(circle at 80% 40%, rgba(255, 255, 255, 0.25) 0.5px, transparent 0.7px);
+  background-size: 3px 3px;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid var(--color-cyan);
+  outline-offset: 3px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ken-burns {
+  animation: kenBurns 18s ease-in-out infinite alternate;
+}
+
+@keyframes kenBurns {
+  from {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.08) translate3d(-1.5%, -1%, 0);
+  }
+}
+
+@keyframes processPulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.process-line {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--color-gold) 70%, white),
+    transparent
+  );
+  animation: processPulse 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .ken-burns,
+  .process-line {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
