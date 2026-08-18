@@ -108,21 +108,21 @@ export const products: Product[] = [
   {
     id: "eco-poste-cuadrado-3m",
     slug: "eco-poste-cuadrado-3m",
-    name: "Eco Poste Cuadrado 3 mts",
-    sku: "EPC-300",
+    name: "Eco Poste H 3 mts",
+    sku: "EPH-300",
     shortDescription:
-      "Poste cuadrado de 3 mts con perfil de encastre H para Eco Tablas en cerramientos modulares.",
+      "Poste perfil H de 3 mts: canal de encastre para Eco Tablas y otros montajes modulares.",
     description:
-      "Eco Poste Cuadrado de 3 metros en material reciclado. Sección cuadrada con canal de encastre en H para deslizar Eco Tablas sin herrajes visibles en cara. Un solo producto para soportes, cercos y cerramientos modulares.",
+      "Eco Poste H de 3 metros en material reciclado. Perfil con canal en H pensado para encastrar Eco Tablas de cerramiento u otros paneles horizontales, sin herrajes visibles en cara. También puede usarse como soporte estructural en montajes de sección cuadrada según proyecto.",
     category: "postes",
     images: [
       {
         src: "/images/products/eco-postes-cuadrados.png",
-        alt: "Eco Poste Cuadrado 3 mts reciclado",
+        alt: "Eco Poste H 3 mts de material reciclado",
       },
       {
         src: "/images/products/sistema-encastre-h.png",
-        alt: "Eco Poste Cuadrado con sistema de encastre H y Eco Tablas",
+        alt: "Eco Poste H con Eco Tablas encastradas",
       },
     ],
     dimensions: {
@@ -134,65 +134,68 @@ export const products: Product[] = [
     recycledContent: "Material reciclado",
     technicalProperties: { ...ecoBaseProperties },
     applications: [
-      "Cerramientos modulares con Eco Tablas",
-      "Cercos y barreras perimetrales",
+      "Encastre de Eco Tablas para cerramientos",
+      "Cercos y barreras perimetrales modulares",
       "Soportes y montajes de sección cuadrada",
     ],
     advantages: [
-      "Sección cuadrada 3 mts",
-      "Encastre en H",
+      "Perfil H de encastre",
+      "Formato 3 mts",
       "Material reciclado",
     ],
     colors: ["Gris azulado industrial"],
     featured: true,
     replacesWood: true,
-    seoTitle: "Eco Poste Cuadrado 3 mts con encastre H | REZINDAR",
+    seoTitle: "Eco Poste H 3 mts para encastre de tablas | REZINDAR",
     seoDescription:
-      "Eco Poste Cuadrado 3 mts con encastre H para cerramientos modulares. REZINDAR.",
+      "Eco Poste H 3 mts: perfil de encastre para Eco Tablas y cerramientos modulares. REZINDAR.",
   },
   {
     id: "eco-tabla-cerramiento",
     slug: "eco-tabla-cerramiento",
-    name: "Eco Tabla para cerramiento",
+    name: "Eco Tabla",
     sku: "ETC-200",
     shortDescription:
-      "Tabla horizontal de material reciclado para encastre en Eco Poste Cuadrado 3 mts.",
+      "Tabla de material reciclado para encastre en Eco Poste H; cerramientos y otros usos constructivos.",
     description:
-      "Eco Tabla para cerramiento en material reciclado. Diseñada para apilarse en el sistema de encastre H del Eco Poste Cuadrado 3 mts, en cercos y barreras exteriores.",
+      "Eco Tabla en material reciclado, diseñada para encastrarse en el canal H del Eco Poste H. Su uso principal es el cerramiento modular (cercos y barreras), y también puede aplicarse en divisiones, paneles horizontales y otros montajes según proyecto.",
     category: "tablas",
     images: [
       {
         src: "/images/products/sistema-encastre-h.png",
-        alt: "Eco Tablas recicladas en sistema de encastre",
+        alt: "Eco Tablas recicladas encastradas en Eco Poste H",
       },
       {
         src: "/images/products/eco-tabla-maciza.png",
-        alt: "Detalle de tabla reciclada REZINDAR",
+        alt: "Detalle de Eco Tabla reciclada REZINDAR",
       },
     ],
     dimensions: {
       length: "según modelo",
-      notes: "Compatible con Eco Poste Cuadrado 3 mts (encastre H).",
+      notes: "Compatible con Eco Poste H 3 mts.",
     },
     weight: null,
     composition: "Material reciclado de origen industrial.",
     recycledContent: "Material reciclado",
     technicalProperties: { ...ecoBaseProperties },
     applications: [
-      "Cerramientos y cercos reciclados",
+      "Cerramientos y cercos modulares",
       "Barreras perimetrales",
-      "Sistemas modulares con Eco Poste Cuadrado",
+      "Divisiones y paneles horizontales",
+      "Otros montajes con Eco Poste H",
     ],
     advantages: [
       "Encastre en perfil H",
+      "Uso principal en cerramiento",
+      "Versátil según proyecto",
       "Material reciclado",
     ],
     colors: ["Gris verdoso", "Carbón moteado"],
     featured: true,
     replacesWood: true,
-    seoTitle: "Eco Tabla reciclada para cerramiento | REZINDAR",
+    seoTitle: "Eco Tabla reciclada para cerramiento y otros usos | REZINDAR",
     seoDescription:
-      "Eco Tabla reciclada para cerramientos modulares. REZINDAR.",
+      "Eco Tabla reciclada: encastre en Eco Poste H para cerramientos y usos constructivos. REZINDAR.",
   },
   {
     id: "eco-tabla-maciza",
