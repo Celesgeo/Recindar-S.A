@@ -2,7 +2,8 @@ import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { ProcessMedia } from "@/components/sections/ProcessMedia";
+
+const chain = ["Materia prima", "Proceso", "Producto"];
 
 export function TechnologyPreview() {
   return (
@@ -10,9 +11,9 @@ export function TechnologyPreview() {
       <div className="container-wide">
         <Reveal>
           <SectionHeading
-            eyebrow="Infraestructura"
-            title="Tecnología que hace posible la transformación"
-            description="De residuo industrial a nueva materia prima. RECINDAR cuenta con infraestructura industrial destinada al procesamiento y transformación de materiales recuperados."
+            eyebrow="Tecnología que transforma"
+            title="Infraestructura industrial para convertir materiales recuperados"
+            description="Planta, maquinaria y procesos reales. La economía circular nace del sistema productivo."
           />
         </Reveal>
 
@@ -29,9 +30,7 @@ export function TechnologyPreview() {
               <div className="absolute inset-0 bg-gradient-to-r from-petrol-deep/70 to-transparent" />
               <div className="absolute bottom-0 left-0 p-6 text-white md:p-8">
                 <p className="text-xs uppercase tracking-[0.18em] text-cyan-soft">Planta</p>
-                <h3 className="mt-2 max-w-md font-display text-3xl">
-                  Procesos industriales reales, no promesas genéricas.
-                </h3>
+                <h3 className="mt-2 max-w-md font-display text-3xl">Lo transformamos.</h3>
               </div>
             </div>
           </Reveal>
@@ -62,13 +61,26 @@ export function TechnologyPreview() {
           </div>
         </div>
 
-        <div className="mt-10">
-          <ProcessMedia />
-        </div>
+        <Reveal delay={120}>
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            {chain.map((item, index) => (
+              <div key={item} className="flex items-center gap-3">
+                <span className="border border-[color:var(--color-line)] bg-off px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-petrol">
+                  {item}
+                </span>
+                {index < chain.length - 1 ? (
+                  <span className="text-cyan" aria-hidden="true">
+                    →
+                  </span>
+                ) : null}
+              </div>
+            ))}
+          </div>
+        </Reveal>
 
         <div className="mt-8">
           <Button href="/tecnologia" variant="ghost">
-            Conocer el proceso productivo
+            Conocer nuestra tecnología
           </Button>
         </div>
       </div>

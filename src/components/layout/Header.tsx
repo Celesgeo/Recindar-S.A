@@ -29,12 +29,33 @@ export function Header() {
         className="container-wide flex items-center justify-between gap-4"
         style={{ minHeight: "72px", paddingTop: "12px", paddingBottom: "12px" }}
       >
-        <Link href="/" aria-label="RECINDAR inicio" style={{ color: "#071f28", textDecoration: "none" }}>
-          <div style={{ fontFamily: "var(--font-syne), sans-serif", fontSize: "26px", fontWeight: 700, color: "#071f28", lineHeight: 1 }}>
-            RECINDAR
+        <Link
+          href="/"
+          aria-label={`${siteConfig.legalName} inicio`}
+          style={{ color: "#071f28", textDecoration: "none" }}
+        >
+          <div
+            style={{
+              fontFamily: "var(--font-syne), sans-serif",
+              fontSize: "26px",
+              fontWeight: 700,
+              color: "#071f28",
+              lineHeight: 1,
+            }}
+          >
+            {siteConfig.name}
           </div>
-          <div style={{ marginTop: "4px", fontSize: "11px", fontWeight: 700, letterSpacing: "0.16em", textTransform: "uppercase", color: "#9a7a2f" }}>
-            S.A. · Reciclaje industrial
+          <div
+            style={{
+              marginTop: "4px",
+              fontSize: "11px",
+              fontWeight: 700,
+              letterSpacing: "0.16em",
+              textTransform: "uppercase",
+              color: "#9a7a2f",
+            }}
+          >
+            S.A. · Transformación industrial
           </div>
         </Link>
 

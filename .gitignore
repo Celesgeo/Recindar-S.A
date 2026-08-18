@@ -33,7 +33,14 @@ yarn-error.log*
 # env / secrets
 .env
 .env.*
-!.env.example
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env.example
 *.key
 *.pem
 credentials*.json

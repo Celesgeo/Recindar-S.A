@@ -2,32 +2,51 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/sections/PageHero";
 import { ProcessFlow } from "@/components/sections/ProcessFlow";
-import { ProcessMedia } from "@/components/sections/ProcessMedia";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { createMetadata, breadcrumbSchema } from "@/lib/seo";
+import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = createMetadata({
-  title: "Tecnología",
+  title: "Tecnología que transforma",
   description:
-    "Infraestructura industrial para procesar y transformar residuos en nuevas materias primas y productos. Tecnología que transforma.",
+    "Infraestructura y procesos industriales de REZINDAR para convertir materiales recuperados en nuevos recursos.",
   path: "/tecnologia",
   image: "/images/process/process-extrusion-line.jpg",
 });
 
 const infrastructureNotes = [
   {
-    title: "Líneas de procesamiento",
-    text: "Equipos destinados a recepción, clasificación y preparación de materiales recuperables.",
+    title: "Planta",
+    text: "Espacios e infraestructura destinados a recepción, procesamiento y transformación de materiales recuperados.",
   },
   {
-    title: "Infraestructura de transformación",
-    text: "Capacidad industrial para formular, moldear y convertir residuos en nuevos productos.",
+    title: "Procesamiento",
+    text: "Secuencia operativa industrial: preparación, transformación y obtención de nuevos materiales.",
   },
   {
-    title: "Maquinaria industrial",
-    text: "Componentes preparados para documentar origen, marcas y modelos una vez validados. Incluye referencias a infraestructura de origen chino y líneas tipo Williams sujetas a confirmación.",
+    title: "Fabricación",
+    text: "Capacidad para convertir materiales recuperados en productos orientados a construcción e infraestructura.",
+  },
+];
+
+const plantImages = [
+  {
+    src: "/images/hero/hero-plant-interior.jpg",
+    alt: "Interior de planta industrial",
+  },
+  {
+    src: "/images/process/tech-shredder-hopper.jpg",
+    alt: "Sistema de triturado",
+  },
+  {
+    src: "/images/process/tech-control-panel.jpg",
+    alt: "Panel de control industrial",
+  },
+  {
+    src: "/images/process/process-extrusion-line.jpg",
+    alt: "Línea de extrusión y transformación",
   },
 ];
 
@@ -47,8 +66,8 @@ export default function TecnologiaPage() {
       />
       <PageHero
         eyebrow="Tecnología que transforma"
-        title="De residuo industrial a nueva materia prima."
-        description="RECINDAR cuenta con infraestructura industrial destinada al procesamiento y transformación de materiales recuperados."
+        title="Infraestructura y procesos para convertir materiales recuperados"
+        description={`${siteConfig.name} cuenta con infraestructura industrial destinada al procesamiento y transformación de materiales recuperados.`}
         image="/images/process/process-extrusion-line.jpg"
         imageAlt="Línea de transformación industrial"
       />
@@ -74,29 +93,12 @@ export default function TecnologiaPage() {
           <Reveal>
             <SectionHeading
               eyebrow="Planta"
-              title="Infraestructura visible, procesos medibles"
+              title="Infraestructura visible"
               description="Fotografías reales de maquinaria, paneles de control, triturado y líneas de transformación."
             />
           </Reveal>
           <div className="mt-10 grid gap-4 md:grid-cols-2">
-            {[
-              {
-                src: "/images/hero/hero-plant-interior.jpg",
-                alt: "Interior de planta industrial",
-              },
-              {
-                src: "/images/process/tech-shredder-hopper.jpg",
-                alt: "Sistema de triturado",
-              },
-              {
-                src: "/images/process/tech-control-panel.jpg",
-                alt: "Panel de control industrial",
-              },
-              {
-                src: "/images/process/process-extrusion-line.jpg",
-                alt: "Línea de extrusión y transformación",
-              },
-            ].map((image, index) => (
+            {plantImages.map((image, index) => (
               <Reveal key={image.src} delay={index * 70}>
                 <div className="relative aspect-[16/10] overflow-hidden bg-petrol">
                   <Image
@@ -109,10 +111,6 @@ export default function TecnologiaPage() {
                 </div>
               </Reveal>
             ))}
-          </div>
-
-          <div className="mt-10">
-            <ProcessMedia />
           </div>
         </div>
       </section>

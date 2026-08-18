@@ -3,10 +3,10 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const flow = [
   "Industria",
-  "Residuo",
-  "Reciclaje RECINDAR",
-  "Material reciclado",
-  "Producto reciclado",
+  "Material descartado",
+  "REZINDAR",
+  "Transformación",
+  "Nuevo recurso",
   "Nueva vida útil",
 ];
 
@@ -17,9 +17,9 @@ export function CircularEconomy() {
         <Reveal>
           <SectionHeading
             tone="dark"
-            eyebrow="Modelo"
-            title="Reciclaje industrial en acción"
-            description="En RECINDAR reciclamos materiales provenientes de procesos industriales y los convertimos en productos reciclados destinados a volver al circuito productivo."
+            eyebrow="Economía circular en acción"
+            title="De residuo a recurso"
+            description="REZINDAR recupera materiales de procesos industriales y los convierte en recursos capaces de volver al circuito productivo."
           />
         </Reveal>
 
@@ -43,9 +43,8 @@ export function CircularEconomy() {
 
         <Reveal delay={200}>
           <p className="mt-10 max-w-3xl text-base leading-relaxed text-white/75">
-            Porque construir el futuro también significa reciclar mejor lo que ya existe.
-            Convertimos residuos industriales en productos reciclados capaces de sustituir materias
-            primas tradicionales en determinadas aplicaciones.
+            La sustentabilidad es consecuencia del proceso industrial: recuperación, transformación y
+            fabricación con infraestructura real.
           </p>
         </Reveal>
       </div>

@@ -2,7 +2,6 @@ import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { odsStrategy } from "@/data/ods";
 
 export function SolutionsPreview() {
   return (
@@ -12,39 +11,41 @@ export function SolutionsPreview() {
           <div className="relative aspect-[4/5] overflow-hidden bg-petrol md:aspect-[5/4]">
             <Image
               src="/images/process/process-shredded-material.jpg"
-              alt="Material industrial listo para reciclaje"
+              alt="Material industrial listo para transformación"
               fill
               className="object-cover"
               sizes="(max-width:1024px) 100vw, 50vw"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-petrol-deep/85 to-transparent" />
-            <p className="absolute bottom-5 left-5 right-5 text-sm text-white/85">
-              Disposición final alineada a los ODS 12 y 13: producción responsable y acción por el
-              clima.
+            <p className="absolute bottom-5 left-5 right-5 font-display text-2xl text-white md:text-3xl">
+              Esto no termina acá.
             </p>
           </div>
         </Reveal>
 
         <Reveal delay={120}>
           <SectionHeading
-            eyebrow="Solución B2B · Agenda 2030"
-            title="Disposición final que suma a los objetivos de la ONU"
-            description="Si tu empresa genera residuos de proceso, RECINDAR ofrece disposición final orientada al reciclaje. Contratar este servicio es una decisión comercial alineada con la Agenda 2030."
+            eyebrow="Soluciones para empresas"
+            title="Gestioná materiales industriales con REZINDAR"
+            description="Recibimos y procesamos determinados materiales provenientes de procesos industriales para transformarlos e incorporarlos nuevamente a un ciclo productivo."
           />
           <ul className="mt-6 space-y-3 text-sm text-muted">
             <li className="border-l-2 border-cyan pl-4">
-              Disposición final responsable para generadores industriales
+              Recuperación y procesamiento de materiales de proceso
             </li>
             <li className="border-l-2 border-green pl-4">
-              Reciclaje de plásticos, cartón, aluminio y multicapa
+              Evaluación caso por caso según tipo y volumen
             </li>
             <li className="border-l-2 border-gold pl-4">
-              {odsStrategy.purchaseHook}
+              Relación comercial B2B con foco industrial
             </li>
           </ul>
-          <div className="mt-8">
-            <Button href="/soluciones" variant="primary" size="lg">
-              Consultar disposición final
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <Button href="/soluciones#consulta" variant="primary" size="lg">
+              Consultar gestión de residuos
+            </Button>
+            <Button href="/contacto?motivo=residuos" variant="ghost" size="lg">
+              Hablar con un asesor
             </Button>
           </div>
         </Reveal>

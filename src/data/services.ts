@@ -4,11 +4,11 @@ export const services: Service[] = [
   {
     id: "disposicion",
     slug: "disposicion-final",
-    title: "Disposición final de residuos",
+    title: "Gestión de materiales industriales",
     description:
-      "Canal B2B para empresas generadoras: disposición final de residuos industriales con orientación al reciclaje y a la reincorporación productiva.",
+      "Canal B2B para empresas generadoras: evaluación y gestión de materiales provenientes de procesos productivos.",
     bullets: [
-      "Evaluación del tipo de residuo",
+      "Evaluación del tipo de material",
       "Orientación sobre volúmenes y frecuencias",
       "Respuesta comercial con criterio técnico",
     ],
@@ -16,24 +16,24 @@ export const services: Service[] = [
   {
     id: "reciclaje",
     slug: "reciclaje-industrial",
-    title: "Reciclaje industrial",
+    title: "Recuperación y transformación",
     description:
-      "Clasificamos y preparamos materiales para su reciclaje, evitando que recursos aprovechables terminen como desperdicio.",
+      "Clasificamos y preparamos materiales para su transformación, reincorporándolos al ciclo productivo.",
     bullets: [
       "Clasificación y acondicionamiento",
-      "Trazabilidad operativa del material",
-      "Enfoque en reciclaje real de planta",
+      "Procesamiento industrial",
+      "Enfoque en transformación real de planta",
     ],
   },
   {
     id: "productos",
     slug: "productos-reciclados",
-    title: "Productos reciclados",
+    title: "Productos para construcción",
     description:
-      "Fabricamos soluciones recicladas para construcción e infraestructura: postes, tablas, deck y TEPLAC.",
+      "Fabricamos soluciones a partir de materiales recuperados: postes, tablas, deck y TEPLAC.",
     bullets: [
-      "Línea Eco reciclada",
-      "Productos térmicos con flotabilidad",
+      "Línea Eco",
+      "Aplicaciones en infraestructura",
       "Cotización comercial B2B",
     ],
   },

@@ -3,13 +3,13 @@ import { PageHero } from "@/components/sections/PageHero";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { certifications } from "@/data/certifications";
+import { Button } from "@/components/ui/Button";
 import { createMetadata, breadcrumbSchema } from "@/lib/seo";
 
 export const metadata: Metadata = createMetadata({
-  title: "Certificaciones y respaldo técnico",
+  title: "Documentación técnica",
   description:
-    "Certificados, homologaciones y documentación técnica de RECINDAR S.A.",
+    "Especificaciones y documentación técnica de materiales y productos REZINDAR disponibles para consulta comercial.",
   path: "/certificaciones",
 });
 
@@ -22,62 +22,35 @@ export default function CertificacionesPage() {
           __html: JSON.stringify(
             breadcrumbSchema([
               { name: "Inicio", path: "/" },
-              { name: "Certificaciones", path: "/certificaciones" },
+              { name: "Documentación técnica", path: "/certificaciones" },
             ]),
           ),
         }}
       />
       <PageHero
         eyebrow="Respaldo técnico"
-        title="Documentación técnica y certificaciones"
-        description="Publicamos certificados y homologaciones únicamente con documentación verificada."
+        title="Respaldo y documentación técnica"
+        description="Las especificaciones y documentación técnica correspondientes a nuestros materiales y productos se encuentran disponibles para consulta comercial."
         image="/images/hero/hero-industrial-yard.jpg"
       />
 
       <section className="section-pad surface-off">
-        <div className="container-wide">
+        <div className="container-wide max-w-3xl">
           <Reveal>
             <SectionHeading
-              eyebrow="Estado"
-              title="Documentación en curso de publicación"
-              description="Cada ficha incluye organismo, número, fecha, vigencia, productos alcanzados y PDF cuando el documento esté disponible."
+              eyebrow="Consulta comercial"
+              title="Información técnica bajo solicitud"
+              description="Publicamos certificados, homologaciones y fichas únicamente cuando disponemos de documentación verificada. Mientras tanto, el equipo comercial puede orientarte sobre usos, formatos y disponibilidad."
             />
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <Button href="/contacto?motivo=tecnico" variant="primary" size="lg">
+                Solicitar información técnica
+              </Button>
+              <Button href="/productos" variant="ghost" size="lg">
+                Ver productos
+              </Button>
+            </div>
           </Reveal>
-
-          <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-            {certifications.map((cert, index) => (
-              <Reveal key={cert.id} delay={index * 80}>
-                <article className="flex h-full flex-col border border-[color:var(--color-line)] bg-white p-6">
-                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-gold">
-                    {cert.status === "pending" ? "En preparación" : "Publicado"}
-                  </p>
-                  <h2 className="mt-4 font-display text-2xl">{cert.name}</h2>
-                  <p className="mt-2 text-sm text-muted">Organismo: {cert.organism}</p>
-                  <p className="mt-4 flex-1 text-sm leading-relaxed text-ink/80">
-                    {cert.description}
-                  </p>
-                  <dl className="mt-6 grid gap-2 border-t border-[color:var(--color-line)] pt-4 text-sm">
-                    <div className="flex justify-between gap-4">
-                      <dt className="text-muted">Número</dt>
-                      <dd>{cert.number ?? "—"}</dd>
-                    </div>
-                    <div className="flex justify-between gap-4">
-                      <dt className="text-muted">Fecha</dt>
-                      <dd>{cert.date ?? "—"}</dd>
-                    </div>
-                    <div className="flex justify-between gap-4">
-                      <dt className="text-muted">Vigencia</dt>
-                      <dd>{cert.validity ?? "—"}</dd>
-                    </div>
-                    <div className="flex justify-between gap-4">
-                      <dt className="text-muted">Documento</dt>
-                      <dd>{cert.documentUrl ? "Disponible" : "—"}</dd>
-                    </div>
-                  </dl>
-                </article>
-              </Reveal>
-            ))}
-          </div>
         </div>
       </section>
 

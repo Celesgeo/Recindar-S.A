@@ -4,12 +4,11 @@ export interface OdsGoal {
   shortTitle: string;
   officialTitle: string;
   color: string;
-  recindarContribution: string;
-  purchaseArgument: string;
+  companyContribution: string;
 }
 
 /**
- * Objetivos de Desarrollo Sostenible alineados a la operación RECINDAR.
+ * Objetivos de Desarrollo Sostenible — referencia institucional secundaria.
  */
 export const odsGoals: OdsGoal[] = [
   {
@@ -19,10 +18,8 @@ export const odsGoals: OdsGoal[] = [
     officialTitle:
       "Construir infraestructuras resilientes, promover la industrialización inclusiva y sostenible y fomentar la innovación",
     color: "#F36D25",
-    recindarContribution:
-      "Infraestructura industrial de reciclaje y fabricación de productos reciclados para obra e infraestructura.",
-    purchaseArgument:
-      "Elegir productos reciclados RECINDAR fortalece una industrialización más sostenible.",
+    companyContribution:
+      "Infraestructura industrial de recuperación y fabricación de materiales para obra e infraestructura.",
   },
   {
     id: "ods-11",
@@ -31,10 +28,8 @@ export const odsGoals: OdsGoal[] = [
     officialTitle:
       "Lograr que las ciudades y los asentamientos humanos sean inclusivos, seguros, resilientes y sostenibles",
     color: "#F99D26",
-    recindarContribution:
-      "Materiales reciclados para construcción, cercos, decks e infraestructura urbana y periurbana.",
-    purchaseArgument:
-      "Incorporar línea Eco en proyectos ayuda a construir con menor dependencia de materias primas vírgenes.",
+    companyContribution:
+      "Materiales recuperados aplicables a construcción, cercos, decks e infraestructura.",
   },
   {
     id: "ods-12",
@@ -42,10 +37,8 @@ export const odsGoals: OdsGoal[] = [
     shortTitle: "Producción y consumo responsables",
     officialTitle: "Garantizar modalidades de consumo y producción sostenibles",
     color: "#BF8B2E",
-    recindarContribution:
-      "Disposición final con destino de reciclaje y fabricación de productos a partir de material reciclado.",
-    purchaseArgument:
-      "Comprar a RECINDAR es optar por producción y consumo responsables en la cadena B2B.",
+    companyContribution:
+      "Recuperación de materiales industriales y reincorporación al ciclo productivo.",
   },
   {
     id: "ods-13",
@@ -53,10 +46,8 @@ export const odsGoals: OdsGoal[] = [
     shortTitle: "Acción por el clima",
     officialTitle: "Adoptar medidas urgentes para combatir el cambio climático y sus efectos",
     color: "#3F7E44",
-    recindarContribution:
-      "Reciclaje industrial que reduce desperdicio y ofrece alternativas a materias primas de mayor impacto en usos seleccionados.",
-    purchaseArgument:
-      "Cada decisión de compra puede sumar a una cadena con menor presión sobre recursos naturales.",
+    companyContribution:
+      "Valorización de residuos industriales que reduce descarte y presión sobre materias primas vírgenes en usos seleccionados.",
   },
   {
     id: "ods-15",
@@ -65,10 +56,8 @@ export const odsGoals: OdsGoal[] = [
     officialTitle:
       "Proteger, restablecer y promover el uso sostenible de los ecosistemas terrestres y gestionar sosteniblemente los bosques",
     color: "#56C02B",
-    recindarContribution:
-      "Productos reciclados pensados para reducir la dependencia de madera en determinadas aplicaciones constructivas.",
-    purchaseArgument:
-      "Especificar Eco Postes, Eco Tablas o Eco Deck es una decisión alineada con el cuidado de ecosistemas terrestres.",
+    companyContribution:
+      "Productos que pueden reducir la dependencia de madera en determinadas aplicaciones constructivas.",
   },
   {
     id: "ods-8",
@@ -77,35 +66,27 @@ export const odsGoals: OdsGoal[] = [
     officialTitle:
       "Promover el crecimiento económico sostenido, inclusivo y sostenible, el empleo pleno y productivo y el trabajo decente",
     color: "#A21942",
-    recindarContribution:
-      "Actividad industrial consolidada que genera valor económico a partir del reciclaje y la disposición final responsable.",
-    purchaseArgument:
-      "Contratar disposición final o comprar productos reciclados sostiene una economía local de transformación.",
+    companyContribution:
+      "Actividad industrial consolidada que genera valor a partir de la transformación de materiales.",
   },
-{
+  {
     id: "ods-17",
     number: 17,
     shortTitle: "Alianzas para lograr los objetivos",
     officialTitle:
       "Fortalecer los medios de implementación y revitalizar la Alianza Mundial para el Desarrollo Sostenible",
     color: "#19486A",
-    recindarContribution:
-      "Alianzas B2B con industrias generadoras y compradores de materiales reciclados para avanzar juntos en la Agenda 2030.",
-    purchaseArgument:
-      "Contratar a RECINDAR es construir una alianza comercial que suma a los objetivos globales de la ONU.",
+    companyContribution:
+      "Relaciones B2B con industrias generadoras y compradores de materiales recuperados.",
   },
 ];
 
 export const odsStrategy = {
   agenda: "Agenda 2030",
   organization: "Organización de las Naciones Unidas (ONU)",
-  headline: "Comprar a RECINDAR es una decisión alineada con los ODS de la ONU.",
+  headline: "Contribución a la economía circular",
   subheadline:
-    "Elegir reciclaje industrial, disposición final responsable y productos reciclados no es solo una compra: es una forma concreta de contribuir a los Objetivos de Desarrollo Sostenible. Cuando tu empresa elige RECINDAR, también elige ayudar al mundo a través de la Agenda 2030.",
-  purchaseHook:
-    "Cada pedido y cada contrato de disposición final es una decisión comercial que suma a la Agenda 2030 de la ONU.",
+    "Las actividades de recuperación y transformación de materiales desarrolladas por REZINDAR pueden contribuir a principios relacionados con producción responsable y economía circular. Estas acciones se relacionan con determinados Objetivos de Desarrollo Sostenible.",
   disclaimer:
-    "RECINDAR alinea su operación y oferta comercial con los ODS de la Agenda 2030. Esta comunicación expresa contribución estratégica a los objetivos globales; no implica certificación, patrocinio ni alianza oficial de las Naciones Unidas.",
-  ctaPrimary: "Comprar alineado a la ONU",
-  ctaSecondary: "Disposición final responsable",
+    "La referencia a los ODS no implica certificación, patrocinio, alianza ni aval oficial de Naciones Unidas.",
 };

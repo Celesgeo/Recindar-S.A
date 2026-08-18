@@ -3,16 +3,16 @@ import { Reveal } from "@/components/ui/Reveal";
 
 const pillars = [
   {
-    title: "RECICLAMOS",
-    text: "Reciclaje industrial de residuos de proceso: el material vuelve a tener utilidad productiva.",
+    title: "RECUPERAMOS",
+    text: "Materiales provenientes de procesos industriales que necesitan una nueva solución.",
   },
   {
-    title: "ALINEAMOS",
-    text: "Cada contrato y cada compra suman a los ODS de la Agenda 2030 de la ONU.",
+    title: "TRANSFORMAMOS",
+    text: "Procesos industriales reales para convertir lo descartado en recurso utilizable.",
   },
   {
     title: "FABRICAMOS",
-    text: "Productos reciclados para construcción e infraestructura: térmicos y con flotabilidad.",
+    text: "Productos para construcción e infraestructura a partir de materiales recuperados.",
   },
 ];
 
@@ -23,9 +23,10 @@ export function Pillars() {
         <Reveal>
           <AnimatedCounter value={30} suffix="+" label="años de trayectoria industrial" />
           <p className="mt-8 max-w-md text-base leading-relaxed text-white/75">
-            Durante décadas perfeccionamos el reciclaje industrial. Hoy esa trayectoria sostiene
-            disposición final para empresas, productos reciclados y una estrategia comercial
-            alineada a los ODS de la ONU.
+            Tres décadas trabajando con materiales, procesos y soluciones industriales.
+          </p>
+          <p className="mt-4 text-sm uppercase tracking-[0.18em] text-gold-soft">
+            Transformamos materiales. Construimos futuro.
           </p>
         </Reveal>
 

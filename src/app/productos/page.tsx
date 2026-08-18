@@ -1,16 +1,14 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/sections/PageHero";
 import { ProductCatalog } from "@/components/products/ProductCatalog";
-import { UnGoalsStrip } from "@/components/sections/UnGoalsSection";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 import { products } from "@/data/products";
-import { odsStrategy } from "@/data/ods";
 import { createMetadata, breadcrumbSchema } from "@/lib/seo";
 
 export const metadata: Metadata = createMetadata({
-  title: "Productos reciclados alineados a ODS ONU",
+  title: "Productos",
   description:
-    "Línea Eco RECINDAR: productos reciclados para construcción. Comprar a RECINDAR es una decisión alineada con la Agenda 2030 de la ONU.",
+    "Productos REZINDAR para construcción e infraestructura: Eco Postes, Eco Tablas, Eco Deck y TEPLAC.",
   path: "/productos",
   image: "/images/products/product-deck-board.jpg",
 });
@@ -30,14 +28,12 @@ export default function ProductosPage() {
         }}
       />
       <PageHero
-        eyebrow="Línea reciclada · Agenda 2030"
-        title="Productos reciclados alineados a los ODS de la ONU"
-        description={`${odsStrategy.purchaseHook} Eco Postes, Eco Tablas, Placa Eco Deck y TEPLAC.`}
+        eyebrow="Productos REZINDAR"
+        title="Materiales recuperados para volver a construir"
+        description="Eco Postes, Eco Tablas, Placa Eco Deck y TEPLAC: productos desarrollados a partir de materiales transformados en planta."
         image="/images/products/product-deck-board.jpg"
-        imageAlt="Productos reciclados RECINDAR alineados a ODS"
+        imageAlt="Productos REZINDAR para construcción"
       />
-
-      <UnGoalsStrip />
 
       <section className="section-pad surface-off">
         <div className="container-wide">

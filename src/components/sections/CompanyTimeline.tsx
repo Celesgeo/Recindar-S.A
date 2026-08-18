@@ -17,10 +17,10 @@ export function CompanyTimeline() {
         <ol className="mt-12 space-y-0 border-l border-[color:var(--color-line)]">
           {timeline.map((event, index) => (
             <Reveal key={event.id} delay={index * 60}>
-              <li className="relative grid gap-2 py-6 pl-8 md:grid-cols-[140px_1fr] md:gap-8">
+              <li className="relative grid gap-2 py-6 pl-8 md:grid-cols-[48px_1fr] md:gap-8">
                 <span className="absolute -left-[5px] top-8 h-2.5 w-2.5 rounded-full bg-cyan" />
                 <p className="text-xs font-bold uppercase tracking-[0.16em] text-gold">
-                  {event.year ?? "Fecha a confirmar"}
+                  {String(index + 1).padStart(2, "0")}
                 </p>
                 <div>
                   <h3 className="font-display text-xl text-ink">{event.title}</h3>

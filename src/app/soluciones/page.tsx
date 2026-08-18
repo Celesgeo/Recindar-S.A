@@ -2,20 +2,18 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/sections/PageHero";
 import { ProcessFlow } from "@/components/sections/ProcessFlow";
-import { UnGoalsStrip } from "@/components/sections/UnGoalsSection";
 import { WasteManagementForm } from "@/components/forms/WasteManagementForm";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { RecyclingMarkLight } from "@/components/ui/RecyclingMark";
 import { materials } from "@/data/materials";
 import { services } from "@/data/services";
-import { odsStrategy } from "@/data/ods";
 import { createMetadata, breadcrumbSchema } from "@/lib/seo";
+import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = createMetadata({
-  title: "Disposición final alineada a ODS ONU",
+  title: "Soluciones para empresas",
   description:
-    "Disposición final de residuos industriales con foco en reciclaje. Contratar a RECINDAR es una decisión alineada con la Agenda 2030 de la ONU.",
+    "Gestión y recuperación de materiales industriales. REZINDAR ofrece soluciones B2B para transformar residuos de proceso en nuevos recursos.",
   path: "/soluciones",
   image: "/images/process/process-receiving-yard.jpg",
 });
@@ -35,19 +33,14 @@ export default function SolucionesPage() {
         }}
       />
       <PageHero
-        eyebrow="Soluciones para empresas · Agenda 2030"
-        title="Disposición final con destino de reciclaje."
-        description={`${odsStrategy.purchaseHook} RECINDAR ofrece recepción, clasificación y transformación en materiales reciclados.`}
+        eyebrow="Soluciones para empresas"
+        title="Gestionar residuos con REZINDAR"
+        description={`${siteConfig.name} ofrece recepción, evaluación y transformación de determinados materiales provenientes de procesos productivos.`}
         image="/images/process/process-receiving-yard.jpg"
-        imageAlt="Recepción de residuos industriales para reciclaje"
+        imageAlt="Recepción de materiales industriales"
       />
 
-      <UnGoalsStrip />
-
       <section className="section-pad">
-        <div className="container-wide mb-10">
-          <RecyclingMarkLight size={56} />
-        </div>
         <div className="container-wide grid gap-8 lg:grid-cols-3">
           {services.map((service, index) => (
             <Reveal key={service.id} delay={index * 80}>
@@ -74,9 +67,9 @@ export default function SolucionesPage() {
         <div className="container-wide grid gap-10 lg:grid-cols-2 lg:items-center">
           <Reveal>
             <SectionHeading
-              eyebrow="Materiales para reciclaje"
-              title="Residuos industriales con potencial de reciclaje."
-              description="Procesamos distintos tipos de residuos provenientes de procesos industriales. Cada corriente se evalúa caso por caso."
+              eyebrow="Materiales"
+              title="Materiales con potencial de transformación"
+              description="Procesamos distintos tipos de materiales provenientes de procesos industriales. Cada corriente se evalúa caso por caso."
             />
           </Reveal>
           <Reveal delay={100}>
@@ -103,16 +96,16 @@ export default function SolucionesPage() {
             <div className="relative min-h-[320px] overflow-hidden bg-petrol">
               <Image
                 src="/images/process/process-shredded-material.jpg"
-                alt="Material reciclado listo para nuevo ciclo"
+                alt="Material recuperado listo para nuevo ciclo"
                 fill
                 className="object-cover"
                 sizes="(max-width:1024px) 100vw, 40vw"
               />
             </div>
             <SectionHeading
-              eyebrow="Consulta B2B · ODS"
-              title="Solicitar disposición final"
-              description="Completá el formulario. Al elegirnos, tu empresa también elige contribuir a la Agenda 2030."
+              eyebrow="Consulta B2B"
+              title="Consultar gestión de residuos"
+              description="Completá el formulario y un asesor comercial se pondrá en contacto."
             />
           </Reveal>
           <Reveal delay={120}>

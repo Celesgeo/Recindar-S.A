@@ -1,11 +1,11 @@
 import type { SiteConfig } from "@/types";
 
 export const siteConfig: SiteConfig = {
-  name: "RECINDAR",
-  legalName: "RECINDAR S.A.",
-  tagline: "Comprar a RECINDAR es sumar a los ODS de la ONU.",
+  name: "REZINDAR",
+  legalName: "REZINDAR S.A.",
+  tagline: "Transformamos materiales. Construimos futuro.",
   description:
-    "Empresa argentina de reciclaje industrial y disposición final. Productos reciclados alineados a la Agenda 2030 de la ONU para construcción e infraestructura.",
+    "Empresa argentina de transformación industrial de materiales y economía circular. Más de 30 años recuperando residuos industriales y fabricando soluciones para construcción e infraestructura.",
   url: "https://recindar-sa-production.up.railway.app",
   locale: "es_AR",
   phone: "+54 9 2304 58-1770",

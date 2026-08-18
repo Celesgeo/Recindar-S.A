@@ -1,12 +1,12 @@
 import type { Product } from "@/types";
 
-/** Línea Eco: propiedades térmicas y flotabilidad. */
-const ecoThermalBuoyancy = {
+/** Propiedades técnicas publicadas solo cuando están validadas. */
+const ecoBaseProperties = {
   compositionPercentage: null,
-  thermalProperties: "Producto térmico",
+  thermalProperties: null,
   insulationProperties: null,
   waterResistance: null,
-  buoyancy: "Con flotabilidad",
+  buoyancy: null,
   mechanicalResistance: null,
   recycledContent: "Material reciclado",
   durability: null,
@@ -18,17 +18,17 @@ export const products: Product[] = [
   {
     id: "eco-poste-redondo-3m",
     slug: "eco-poste-redondo-3m",
-    name: "Eco Poste Redondo 3 m",
+    name: "Eco Poste Redondo 3 mts",
     sku: "EPR-300",
     shortDescription:
-      "Poste redondo reciclado, térmico y con flotabilidad, para infraestructura y construcción.",
+      "Poste redondo de material reciclado para infraestructura y construcción.",
     description:
-      "Eco Poste Redondo de 3 metros en material reciclado. Producto térmico con flotabilidad, fabricado mediante reciclaje industrial. Orientado a cercos, infraestructura y aplicaciones que buscan sustituir madera en usos seleccionados.",
+      "Eco Poste Redondo de 3 metros en material reciclado, fabricado mediante transformación industrial. Orientado a cercos, infraestructura y aplicaciones que buscan sustituir madera en usos seleccionados.",
     category: "postes",
     images: [
       {
         src: "/images/products/eco-postes-redondos-planta.png",
-        alt: "Eco Postes redondos reciclados en planta RECINDAR",
+        alt: "Eco Postes redondos reciclados en planta REZINDAR",
       },
       {
         src: "/images/products/product-round-posts.jpg",
@@ -36,13 +36,13 @@ export const products: Product[] = [
       },
     ],
     dimensions: {
-      length: "3 m",
-      notes: "Medidas comerciales de referencia. Confirmar diámetro y tolerancia con el área comercial.",
+      length: "3 mts",
+      notes: "Medidas comerciales de referencia. Diámetro y tolerancia se confirman con el área comercial.",
     },
     weight: null,
     composition: "Material reciclado de origen industrial.",
     recycledContent: "Material reciclado",
-    technicalProperties: { ...ecoThermalBuoyancy },
+    technicalProperties: { ...ecoBaseProperties },
     applications: [
       "Cercos e infraestructura",
       "Construcción exterior",
@@ -50,8 +50,6 @@ export const products: Product[] = [
     ],
     advantages: [
       "Material reciclado",
-      "Producto térmico",
-      "Con flotabilidad",
       "Alternativa a madera en aplicaciones seleccionadas",
     ],
     colors: ["Gris industrial", "Moteado reciclado"],
@@ -59,19 +57,19 @@ export const products: Product[] = [
     datasheet: null,
     featured: true,
     replacesWood: true,
-    seoTitle: "Eco Poste Redondo 3 m reciclado | RECINDAR",
+    seoTitle: "Eco Poste Redondo 3 mts reciclado | REZINDAR",
     seoDescription:
-      "Eco Poste Redondo 3 m de material reciclado: térmico, con flotabilidad. RECINDAR Argentina.",
+      "Eco Poste Redondo 3 mts de material reciclado para infraestructura. REZINDAR Argentina.",
   },
   {
     id: "eco-poste-redondo-4m",
     slug: "eco-poste-redondo-4m",
-    name: "Eco Poste Redondo 4 m",
+    name: "Eco Poste Redondo 4 mts",
     sku: "EPR-400",
     shortDescription:
-      "Poste redondo reciclado de 4 metros, térmico y con flotabilidad, para obras de mayor escala.",
+      "Poste redondo de material reciclado de 4 metros para obras de mayor escala.",
     description:
-      "Eco Poste Redondo de 4 metros en material reciclado. Formato extendido de la línea térmica con flotabilidad, para infraestructura y cercos de mayor alcance.",
+      "Eco Poste Redondo de 4 metros en material reciclado. Formato extendido para infraestructura y cercos de mayor alcance.",
     category: "postes",
     images: [
       {
@@ -80,117 +78,73 @@ export const products: Product[] = [
       },
     ],
     dimensions: {
-      length: "4 m",
-      notes: "Medidas comerciales de referencia. Confirmar diámetro y tolerancia con el área comercial.",
+      length: "4 mts",
+      notes: "Medidas comerciales de referencia. Diámetro y tolerancia se confirman con el área comercial.",
     },
     weight: null,
     composition: "Material reciclado de origen industrial.",
     recycledContent: "Material reciclado",
-    technicalProperties: { ...ecoThermalBuoyancy },
+    technicalProperties: { ...ecoBaseProperties },
     applications: [
       "Infraestructura de mayor escala",
       "Cercos de mayor altura",
       "Proyectos industriales y rurales",
     ],
     advantages: [
-      "Formato 4 m",
+      "Formato 4 mts",
       "Material reciclado",
-      "Producto térmico",
-      "Con flotabilidad",
     ],
     colors: ["Gris industrial", "Moteado reciclado"],
     featured: true,
     replacesWood: true,
-    seoTitle: "Eco Poste Redondo 4 m reciclado | RECINDAR",
+    seoTitle: "Eco Poste Redondo 4 mts reciclado | REZINDAR",
     seoDescription:
-      "Eco Poste Redondo 4 m reciclado: térmico y con flotabilidad. Fabricación industrial RECINDAR.",
+      "Eco Poste Redondo 4 mts de material reciclado. Fabricación industrial REZINDAR.",
   },
   {
     id: "eco-poste-cuadrado-3m",
     slug: "eco-poste-cuadrado-3m",
-    name: "Eco Poste Cuadrado 3 m",
+    name: "Eco Poste Cuadrado 3 mts",
     sku: "EPC-300",
     shortDescription:
-      "Poste cuadrado reciclado, térmico y con flotabilidad, para montajes estructurales y cerramientos.",
+      "Poste cuadrado de 3 mts con perfil de encastre H para Eco Tablas en cerramientos modulares.",
     description:
-      "Eco Poste Cuadrado de 3 metros en material reciclado. Sección rectangular/cuadrada para soportes, cercos y sistemas de montaje. Producto térmico con flotabilidad.",
+      "Eco Poste Cuadrado de 3 metros en material reciclado. Sección cuadrada con canal de encastre en H para deslizar Eco Tablas sin herrajes visibles en cara. Un solo producto para soportes, cercos y cerramientos modulares.",
     category: "postes",
     images: [
       {
         src: "/images/products/eco-postes-cuadrados.png",
-        alt: "Eco Postes cuadrados reciclados",
+        alt: "Eco Poste Cuadrado 3 mts reciclado",
       },
       {
-        src: "/images/products/product-plank-teal.jpg",
-        alt: "Detalle de Eco Poste reciclado",
+        src: "/images/products/sistema-encastre-h.png",
+        alt: "Eco Poste Cuadrado con sistema de encastre H y Eco Tablas",
       },
     ],
     dimensions: {
-      length: "3 m",
-      notes: "Medidas comerciales de referencia. Confirmar sección exacta con el área comercial.",
+      length: "3 mts",
+      notes: "Medidas comerciales de referencia. Sección y tolerancia se confirman con el área comercial.",
     },
     weight: null,
     composition: "Material reciclado de origen industrial.",
     recycledContent: "Material reciclado",
-    technicalProperties: { ...ecoThermalBuoyancy },
+    technicalProperties: { ...ecoBaseProperties },
     applications: [
-      "Soportes y estructuras",
-      "Cercos y cerramientos",
-      "Montajes de sección cuadrada",
+      "Cerramientos modulares con Eco Tablas",
+      "Cercos y barreras perimetrales",
+      "Soportes y montajes de sección cuadrada",
     ],
     advantages: [
-      "Sección cuadrada",
+      "Sección cuadrada 3 mts",
+      "Encastre en H",
       "Material reciclado",
-      "Producto térmico",
-      "Con flotabilidad",
     ],
     colors: ["Gris azulado industrial"],
     featured: true,
     replacesWood: true,
-    seoTitle: "Eco Poste Cuadrado 3 m reciclado | RECINDAR",
+    seoTitle: "Eco Poste Cuadrado 3 mts con encastre H | REZINDAR",
     seoDescription:
-      "Eco Poste Cuadrado 3 m de material reciclado: térmico, con flotabilidad. RECINDAR.",
-  },
-  {
-    id: "eco-poste-h-encastre",
-    slug: "eco-poste-h-encastre",
-    name: "Eco Poste H de encastre",
-    sku: "EPH-100",
-    shortDescription:
-      "Perfil H reciclado para encastre rápido de Eco Tablas en cerramientos modulares.",
-    description:
-      "Eco Poste H de encastre en material reciclado. Canal en H para deslizar Eco Tablas sin herrajes visibles en cara. Producto térmico con flotabilidad para sistemas modulares de cerco y barrera.",
-    category: "postes",
-    images: [
-      {
-        src: "/images/products/sistema-encastre-h.png",
-        alt: "Eco Poste H reciclado con tablas de encastre",
-      },
-    ],
-    dimensions: {
-      notes: "Altura y sección según modelo. Confirmar compatibilidad con Eco Tablas.",
-    },
-    weight: null,
-    composition: "Material reciclado de origen industrial.",
-    recycledContent: "Material reciclado",
-    technicalProperties: { ...ecoThermalBuoyancy },
-    applications: [
-      "Cerramientos modulares reciclados",
-      "Cercos perimetrales",
-      "Sistemas de encastre con Eco Tablas",
-    ],
-    advantages: [
-      "Encastre en H",
-      "Material reciclado",
-      "Producto térmico",
-      "Con flotabilidad",
-    ],
-    colors: ["Gris industrial"],
-    featured: true,
-    replacesWood: true,
-    seoTitle: "Eco Poste H de encastre reciclado | RECINDAR",
-    seoDescription:
-      "Eco Poste H reciclado para cerramientos modulares. Térmico y con flotabilidad. RECINDAR.",
+      "Eco Poste Cuadrado 3 mts con encastre H para cerramientos modulares. REZINDAR.",
   },
   {
     id: "eco-tabla-cerramiento",
@@ -198,9 +152,9 @@ export const products: Product[] = [
     name: "Eco Tabla para cerramiento",
     sku: "ETC-200",
     shortDescription:
-      "Tabla horizontal reciclada para encastre en Eco Poste H. Térmica y con flotabilidad.",
+      "Tabla horizontal de material reciclado para encastre en Eco Poste Cuadrado 3 mts.",
     description:
-      "Eco Tabla para cerramiento en material reciclado. Diseñada para apilarse en sistemas de encastre con Eco Poste H. Producto térmico con flotabilidad para cercos y barreras exteriores.",
+      "Eco Tabla para cerramiento en material reciclado. Diseñada para apilarse en el sistema de encastre H del Eco Poste Cuadrado 3 mts, en cercos y barreras exteriores.",
     category: "tablas",
     images: [
       {
@@ -209,34 +163,32 @@ export const products: Product[] = [
       },
       {
         src: "/images/products/eco-tabla-maciza.png",
-        alt: "Detalle de tabla reciclada RECINDAR",
+        alt: "Detalle de tabla reciclada REZINDAR",
       },
     ],
     dimensions: {
       length: "según modelo",
-      notes: "Compatible con Eco Poste H de encastre.",
+      notes: "Compatible con Eco Poste Cuadrado 3 mts (encastre H).",
     },
     weight: null,
     composition: "Material reciclado de origen industrial.",
     recycledContent: "Material reciclado",
-    technicalProperties: { ...ecoThermalBuoyancy },
+    technicalProperties: { ...ecoBaseProperties },
     applications: [
       "Cerramientos y cercos reciclados",
       "Barreras perimetrales",
-      "Sistemas modulares con poste H",
+      "Sistemas modulares con Eco Poste Cuadrado",
     ],
     advantages: [
       "Encastre en perfil H",
       "Material reciclado",
-      "Producto térmico",
-      "Con flotabilidad",
     ],
     colors: ["Gris verdoso", "Carbón moteado"],
     featured: true,
     replacesWood: true,
-    seoTitle: "Eco Tabla reciclada para cerramiento | RECINDAR",
+    seoTitle: "Eco Tabla reciclada para cerramiento | REZINDAR",
     seoDescription:
-      "Eco Tabla reciclada para cerramientos modulares. Térmica y con flotabilidad. RECINDAR.",
+      "Eco Tabla reciclada para cerramientos modulares. REZINDAR.",
   },
   {
     id: "eco-tabla-maciza",
@@ -244,9 +196,9 @@ export const products: Product[] = [
     name: "Eco Tabla Maciza",
     sku: "ETM-220",
     shortDescription:
-      "Tabla maciza reciclada de aproximadamente 2 m, térmica y con flotabilidad.",
+      "Tabla maciza de material reciclado de aproximadamente 2 mts.",
     description:
-      "Eco Tabla Maciza en material reciclado. Perfil denso con núcleo compuesto, orientada a usos constructivos e industriales. Formato de referencia cercano a 2 metros y distintos espesores según modelo. Producto térmico con flotabilidad.",
+      "Eco Tabla Maciza en material reciclado. Perfil denso orientado a usos constructivos e industriales. Formato de referencia cercano a 2 metros y distintos espesores según modelo.",
     category: "tablas",
     images: [
       {
@@ -259,14 +211,14 @@ export const products: Product[] = [
       },
     ],
     dimensions: {
-      length: "aprox. 2 m",
+      length: "aprox. 2 mts",
       thickness: "según modelo (incl. aprox. 2\")",
-      notes: "Espesores y largos exactos sujetos a confirmación comercial.",
+      notes: "Espesores y largos exactos se confirman con el área comercial.",
     },
     weight: null,
     composition: "Material reciclado de origen industrial.",
     recycledContent: "Material reciclado",
-    technicalProperties: { ...ecoThermalBuoyancy },
+    technicalProperties: { ...ecoBaseProperties },
     applications: [
       "Construcción e infraestructura",
       "Usos industriales seleccionados",
@@ -274,16 +226,14 @@ export const products: Product[] = [
     ],
     advantages: [
       "Perfil macizo reciclado",
-      "Producto térmico",
-      "Con flotabilidad",
       "Formatos versátiles según modelo",
     ],
     colors: ["Teal gris industrial"],
     featured: true,
     replacesWood: true,
-    seoTitle: "Eco Tabla Maciza reciclada | RECINDAR",
+    seoTitle: "Eco Tabla Maciza reciclada | REZINDAR",
     seoDescription:
-      "Eco Tabla Maciza reciclada ~2 m: térmica y con flotabilidad. RECINDAR Argentina.",
+      "Eco Tabla Maciza reciclada de aproximadamente 2 mts. REZINDAR Argentina.",
   },
   {
     id: "teplac",
@@ -306,7 +256,7 @@ export const products: Product[] = [
       },
     ],
     dimensions: {
-      notes: "Formatos y espesores sujetos a confirmación comercial.",
+      notes: "Formatos y espesores se confirman según pedido comercial.",
     },
     weight: null,
     composition:
@@ -336,9 +286,9 @@ export const products: Product[] = [
     ],
     featured: true,
     replacesWood: false,
-    seoTitle: "TEPLAC placa reciclada | RECINDAR",
+    seoTitle: "TEPLAC placa reciclada | REZINDAR",
     seoDescription:
-      "TEPLAC: placa reciclada a partir de cartulina y envases multicapa. RECINDAR.",
+      "TEPLAC: placa reciclada a partir de cartulina y envases multicapa. REZINDAR.",
   },
   {
     id: "placa-eco-deck",
@@ -346,9 +296,9 @@ export const products: Product[] = [
     name: "Placa Eco Deck",
     sku: "PED-001",
     shortDescription:
-      "Placa para deck reciclada, térmica y con flotabilidad.",
+      "Placa para deck elaborada con material reciclado.",
     description:
-      "Placa Eco Deck en material reciclado, con perfil extruido y superficie antideslizante. Producto térmico con flotabilidad para solados y decks exteriores.",
+      "Placa Eco Deck en material reciclado, con perfil extruido y superficie antideslizante para solados y decks exteriores.",
     category: "deck",
     images: [
       {
@@ -362,7 +312,7 @@ export const products: Product[] = [
     weight: null,
     composition: "Material reciclado de origen industrial.",
     recycledContent: "Material reciclado",
-    technicalProperties: { ...ecoThermalBuoyancy },
+    technicalProperties: { ...ecoBaseProperties },
     applications: [
       "Decks y solados exteriores",
       "Espacios peatonales",
@@ -370,16 +320,14 @@ export const products: Product[] = [
     ],
     advantages: [
       "Material reciclado",
-      "Producto térmico",
-      "Con flotabilidad",
       "Alternativa a madera en decks seleccionados",
     ],
     colors: ["Carbón", "Gris industrial"],
     featured: true,
     replacesWood: true,
-    seoTitle: "Placa Eco Deck reciclada | RECINDAR",
+    seoTitle: "Placa Eco Deck reciclada | REZINDAR",
     seoDescription:
-      "Placa Eco Deck reciclada: térmica y con flotabilidad. RECINDAR Argentina.",
+      "Placa Eco Deck de material reciclado. REZINDAR Argentina.",
   },
 ];
 

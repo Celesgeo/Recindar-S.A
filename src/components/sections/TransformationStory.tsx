@@ -9,14 +9,29 @@ const stages = [
     alt: "Recepción de residuos industriales",
   },
   {
-    title: "Proceso industrial",
+    title: "Recuperación",
+    image: "/images/process/process-shredded-material.jpg",
+    alt: "Material industrial recuperado",
+  },
+  {
+    title: "Procesamiento",
     image: "/images/process/tech-shredder-hopper.jpg",
     alt: "Procesamiento industrial de materiales",
   },
   {
-    title: "Nuevo producto",
+    title: "Transformación",
+    image: "/images/process/process-extrusion-line.jpg",
+    alt: "Línea de transformación industrial",
+  },
+  {
+    title: "Nuevo material",
+    image: "/images/products/product-plank-teal.jpg",
+    alt: "Nuevo material fabricado",
+  },
+  {
+    title: "Nueva aplicación",
     image: "/images/products/product-deck-board.jpg",
-    alt: "Producto terminado fabricado con materiales recuperados",
+    alt: "Producto aplicado en construcción",
   },
 ];
 
@@ -26,31 +41,31 @@ export function TransformationStory() {
       <div className="container-wide">
         <Reveal>
           <SectionHeading
-            eyebrow="Transformación"
-            title="Un residuo reciclado puede ser el comienzo de algo nuevo"
-            description="La basura deja de ser basura cuando se recicla y vuelve a convertirse en materia útil. En RECINDAR, ese cambio ocurre con planta, proceso y trayectoria industrial."
+            eyebrow="De residuo a recurso"
+            title="Un material que termina su función puede ser el comienzo de otra"
+            description="Lo que para algunos termina, para nosotros vuelve a empezar."
           />
         </Reveal>
 
-        <div className="mt-12 grid gap-5 lg:grid-cols-3">
+        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {stages.map((stage, index) => (
-            <Reveal key={stage.title} delay={index * 120}>
+            <Reveal key={stage.title} delay={index * 80}>
               <article className="group relative overflow-hidden bg-petrol-deep text-white">
-                <div className="relative aspect-[4/5] overflow-hidden">
+                <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
                     src={stage.image}
                     alt={stage.alt}
                     fill
                     className="object-cover transition duration-700 group-hover:scale-105"
-                    sizes="(max-width:1024px) 100vw, 33vw"
+                    sizes="(max-width:1024px) 50vw, 33vw"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-petrol-deep via-petrol-deep/35 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-petrol-deep via-petrol-deep/40 to-transparent" />
                 </div>
                 <div className="absolute inset-x-0 bottom-0 p-5">
                   <p className="text-xs uppercase tracking-[0.18em] text-cyan-soft">
-                    Etapa {index + 1}
+                    {String(index + 1).padStart(2, "0")}
                   </p>
-                  <h3 className="mt-2 font-display text-2xl">{stage.title}</h3>
+                  <h3 className="mt-2 font-display text-xl md:text-2xl">{stage.title}</h3>
                 </div>
               </article>
             </Reveal>
@@ -58,12 +73,12 @@ export function TransformationStory() {
         </div>
 
         <Reveal delay={200}>
-          <div className="mt-8 flex items-center gap-3 overflow-hidden">
-            <div className="process-line h-px flex-1" />
-            <p className="shrink-0 text-xs uppercase tracking-[0.18em] text-muted">
-              Residuo → Reciclaje → Producto
+          <div className="mt-8 flex items-center gap-3 overflow-x-auto">
+            <div className="process-line h-px min-w-[2rem] flex-1" />
+            <p className="shrink-0 text-xs uppercase tracking-[0.16em] text-muted">
+              Residuo → Recuperación → Procesamiento → Transformación → Material → Aplicación
             </p>
-            <div className="process-line h-px flex-1" />
+            <div className="process-line h-px min-w-[2rem] flex-1" />
           </div>
         </Reveal>
       </div>

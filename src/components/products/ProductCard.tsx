@@ -2,11 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Product } from "@/types";
 import { categoryLabels } from "@/data/site";
+import { hasSpecValue } from "@/lib/utils";
 
 export function ProductCard({ product }: { product: Product }) {
-  const isThermal = Boolean(product.technicalProperties.thermalProperties);
-  const hasBuoyancy = Boolean(product.technicalProperties.buoyancy);
-  const isRecycled = Boolean(
+  const isThermal = hasSpecValue(product.technicalProperties.thermalProperties);
+  const hasBuoyancy = hasSpecValue(product.technicalProperties.buoyancy);
+  const isRecycled = hasSpecValue(
     product.technicalProperties.recycledContent ?? product.recycledContent,
   );
 
@@ -34,11 +35,14 @@ export function ProductCard({ product }: { product: Product }) {
           </Link>
         </h3>
         <p className="mt-2 text-sm leading-relaxed text-muted">{product.shortDescription}</p>
+        {product.applications[0] ? (
+          <p className="mt-2 text-sm text-ink/75">{product.applications[0]}</p>
+        ) : null}
 
         <div className="mt-3 flex flex-wrap gap-2">
           {isRecycled ? (
             <span className="rounded-sm bg-off px-2 py-1 text-[0.65rem] font-bold uppercase tracking-[0.12em] text-petrol">
-              Reciclado
+              Material reciclado
             </span>
           ) : null}
           {isThermal ? (
@@ -58,7 +62,7 @@ export function ProductCard({ product }: { product: Product }) {
             href={`/productos/${product.slug}`}
             className="focus-ring text-sm font-semibold text-petrol hover:text-cyan"
           >
-            Ver ficha técnica →
+            Ver producto →
           </Link>
         </div>
       </div>

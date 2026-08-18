@@ -5,8 +5,8 @@ export const mainNavigation: NavItem[] = [
   { label: "Soluciones", href: "/soluciones" },
   { label: "Productos", href: "/productos" },
   { label: "Tecnología", href: "/tecnologia" },
-  { label: "Agenda 2030", href: "/sustentabilidad" },
-  { label: "Certificaciones", href: "/certificaciones" },
+  { label: "Sustentabilidad", href: "/sustentabilidad" },
+  { label: "Documentación", href: "/certificaciones" },
   { label: "Contacto", href: "/contacto" },
 ];
 
@@ -14,14 +14,14 @@ export const footerNavigation = {
   empresa: [
     { label: "Historia y trayectoria", href: "/empresa" },
     { label: "Tecnología", href: "/tecnologia" },
-    { label: "Agenda 2030 · ONU", href: "/sustentabilidad" },
-    { label: "Certificaciones", href: "/certificaciones" },
+    { label: "Economía circular", href: "/sustentabilidad" },
+    { label: "Documentación técnica", href: "/certificaciones" },
   ],
   soluciones: [
-    { label: "Disposición final", href: "/soluciones" },
-    { label: "Línea reciclada ODS", href: "/productos" },
-    { label: "Cotizar productos", href: "/contacto?motivo=cotizacion" },
-    { label: "Asesoramiento comercial", href: "/contacto" },
+    { label: "Gestión de residuos", href: "/soluciones" },
+    { label: "Productos", href: "/productos" },
+    { label: "Solicitar cotización", href: "/contacto?motivo=cotizacion" },
+    { label: "Hablar con un asesor", href: "/contacto" },
   ],
   legal: [
     { label: "Política de privacidad", href: "/privacidad" },

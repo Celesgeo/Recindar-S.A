@@ -40,6 +40,15 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async redirects() {
+    return [
+      {
+        source: "/productos/eco-poste-h-encastre",
+        destination: "/productos/eco-poste-cuadrado-3m",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

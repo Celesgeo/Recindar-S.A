@@ -5,7 +5,7 @@ import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = createMetadata({
   title: "Política de privacidad",
-  description: "Política de privacidad del sitio web de RECINDAR S.A.",
+  description: "Política de privacidad del sitio web de REZINDAR S.A.",
   path: "/privacidad",
   noIndex: true,
 });
@@ -21,7 +21,7 @@ export default function PrivacidadPage() {
       <section className="section-pad">
         <div className="container-page prose-like max-w-3xl space-y-6 text-sm leading-relaxed text-muted">
           <p>
-            {siteConfig.legalName} (“RECINDAR”) trata los datos personales suministrados a través
+            {siteConfig.legalName} (“REZINDAR”) trata los datos personales suministrados a través
             de formularios de contacto, consulta comercial y gestión de residuos con la finalidad
             de responder solicitudes, brindar asesoramiento y gestionar relaciones comerciales B2B.
           </p>

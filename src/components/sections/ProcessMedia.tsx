@@ -60,8 +60,7 @@ export function ProcessMedia() {
               Videos de proceso
             </p>
             <p className="mt-3 text-sm leading-relaxed text-muted">
-              Visuales preparados para clips de maquinaria y transformación. Mientras se incorporan
-              los MP4 finales, el sitio muestra secuencias ilustrativas basadas en la planta real.
+              Secuencias visuales del proceso industrial en planta.
             </p>
           </div>
 

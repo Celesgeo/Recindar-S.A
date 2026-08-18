@@ -9,7 +9,7 @@ export function Footer() {
       <div className="container-wide section-pad !pb-10 !pt-16">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div>
-            <p className="font-display text-2xl tracking-[0.04em]">RECINDAR</p>
+            <p className="font-display text-2xl tracking-[0.04em]">REZINDAR</p>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-white/65">
               Empresa argentina de reciclaje industrial y disposición final de residuos. Fabricamos
               productos reciclados para la construcción.

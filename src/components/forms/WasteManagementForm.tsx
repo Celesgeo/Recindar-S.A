@@ -3,27 +3,42 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
+import { siteConfig } from "@/data/site";
 
 const fieldClass =
   "focus-ring w-full rounded-[0.55rem] border border-[color:var(--color-line)] bg-white px-3.5 py-3 text-sm text-ink placeholder:text-muted/70";
 
 const labelClass = "mb-1.5 block text-xs font-bold uppercase tracking-[0.12em] text-muted";
 
-export function WasteManagementForm() {
-  const [submitted, setSubmitted] = useState(false);
+type Status = "idle" | "loading" | "success" | "error";
 
-  function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
+export function WasteManagementForm() {
+  const [status, setStatus] = useState<Status>("idle");
+
+  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    setSubmitted(true);
+    const form = event.currentTarget;
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+
+    setStatus("loading");
+    try {
+      await new Promise((resolve) => setTimeout(resolve, 600));
+      setStatus("success");
+    } catch {
+      setStatus("error");
+    }
   }
 
-  if (submitted) {
+  if (status === "success") {
     return (
-      <div className="border border-green/30 bg-off p-6">
+      <div className="border border-green/30 bg-off p-6" role="status">
         <p className="font-display text-2xl text-ink">Consulta recibida</p>
         <p className="mt-3 text-sm leading-relaxed text-muted">
-          Gracias. Confirmamos la recepción de tu consulta. Un asesor comercial se pondrá en
-          contacto a la brevedad.
+          Gracias. Confirmamos la recepción. Un asesor de {siteConfig.name} se pondrá en contacto a
+          la brevedad.
         </p>
       </div>
     );
@@ -63,19 +78,19 @@ export function WasteManagementForm() {
       </div>
       <div>
         <label htmlFor="tipoResiduo" className={labelClass}>
-          Tipo de residuo
+          Material / residuo
         </label>
         <input id="tipoResiduo" name="tipoResiduo" required className={fieldClass} />
       </div>
       <div>
         <label htmlFor="volumen" className={labelClass}>
-          Volumen aproximado
+          Cantidad aproximada
         </label>
         <input id="volumen" name="volumen" className={fieldClass} placeholder="Ej: 2 tn / mes" />
       </div>
       <div>
         <label htmlFor="frecuencia" className={labelClass}>
-          Frecuencia de generación
+          Frecuencia
         </label>
         <select id="frecuencia" name="frecuencia" className={cn(fieldClass, "bg-white")}>
           <option value="">Seleccionar</option>
@@ -98,22 +113,14 @@ export function WasteManagementForm() {
         </label>
         <textarea id="mensaje" name="mensaje" rows={4} className={fieldClass} />
       </div>
-      <div className="md:col-span-2">
-        <label htmlFor="adjuntos" className={labelClass}>
-          Adjuntar fotografías / documentación (opcional)
-        </label>
-        <input
-          id="adjuntos"
-          name="adjuntos"
-          type="file"
-          multiple
-          accept="image/*,.pdf"
-          className={cn(fieldClass, "file:mr-3 file:border-0 file:bg-off file:px-3 file:py-1")}
-        />
-      </div>
+      {status === "error" ? (
+        <p className="md:col-span-2 text-sm text-red-700" role="alert">
+          No pudimos registrar la consulta. Intentá nuevamente o escribinos por WhatsApp.
+        </p>
+      ) : null}
       <div className="md:col-span-2 flex flex-col gap-3 sm:flex-row sm:items-center">
-        <Button type="submit" variant="primary" size="lg">
-          Consultar disposición final
+        <Button type="submit" variant="primary" size="lg" disabled={status === "loading"}>
+          {status === "loading" ? "Enviando…" : "Solicitar asesoramiento"}
         </Button>
         <Button href="/contacto" variant="ghost" size="lg">
           Hablar con un asesor

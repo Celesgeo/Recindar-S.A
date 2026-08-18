@@ -1,34 +1,32 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/sections/PageHero";
 import { CircularEconomy } from "@/components/sections/CircularEconomy";
-import { WoodAlternative } from "@/components/sections/WoodAlternative";
-import { UnGoalsSection, UnGoalsStrip } from "@/components/sections/UnGoalsSection";
+import { UnGoalsSection } from "@/components/sections/UnGoalsSection";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { odsStrategy } from "@/data/ods";
 import { createMetadata, breadcrumbSchema } from "@/lib/seo";
 
 export const metadata: Metadata = createMetadata({
-  title: "Sustentabilidad y Agenda 2030 ONU",
+  title: "Economía circular y sustentabilidad",
   description:
-    "RECINDAR alinea reciclaje industrial y productos reciclados con los ODS de la ONU. Comprar a RECINDAR es contribuir a la Agenda 2030.",
+    "La economía circular en REZINDAR es consecuencia del proceso industrial: recuperación, transformación y fabricación de nuevos materiales.",
   path: "/sustentabilidad",
   image: "/images/process/process-shredded-material.jpg",
 });
 
 const pillars = [
   {
-    title: "Reciclaje industrial",
-    text: "Reincorporamos residuos industriales al ciclo productivo mediante reciclaje real de planta.",
+    title: "Recuperación industrial",
+    text: "Reincorporamos materiales de proceso al ciclo productivo mediante transformación real de planta.",
   },
   {
-    title: "Disposición final responsable",
-    text: "Canal B2B para empresas que necesitan una solución seria, alineada a producción y consumo responsables.",
+    title: "Gestión B2B",
+    text: "Canal comercial para empresas que necesitan una solución seria para materiales industriales.",
   },
   {
-    title: "Compra con impacto global",
-    text: "Elegir productos reciclados RECINDAR es una decisión comercial alineada con los ODS de la ONU.",
+    title: "Nuevos recursos",
+    text: "Fabricamos productos destinados a construcción e infraestructura a partir de materiales recuperados.",
   },
 ];
 
@@ -47,22 +45,20 @@ export default function SustentabilidadPage() {
         }}
       />
       <PageHero
-        eyebrow="Agenda 2030 · ONU"
-        title={odsStrategy.headline}
-        description={odsStrategy.subheadline}
+        eyebrow="Economía circular"
+        title="Contribución a la economía circular"
+        description="Las actividades de recuperación y transformación de materiales desarrolladas por REZINDAR pueden contribuir a principios relacionados con producción responsable y economía circular."
         image="/images/process/process-shredded-material.jpg"
-        imageAlt="Reciclaje industrial alineado a los ODS de la ONU"
+        imageAlt="Materiales industriales en proceso de transformación"
       />
-
-      <UnGoalsStrip />
 
       <section className="section-pad">
         <div className="container-wide">
           <Reveal>
             <SectionHeading
-              eyebrow="Estrategia de marca"
-              title="La sustentabilidad se demuestra con decisiones de compra"
-              description="No hablamos de promesas genéricas. Hablamos de reciclaje industrial, disposición final y productos reciclados que permiten a tu empresa contribuir a los objetivos globales de la ONU."
+              eyebrow="Enfoque"
+              title="Sustentabilidad como resultado del proceso"
+              description="No es un discurso ambiental genérico: es infraestructura, tecnología y décadas de trabajo con materiales."
             />
           </Reveal>
           <div className="mt-10 grid gap-4 md:grid-cols-3">
@@ -78,9 +74,8 @@ export default function SustentabilidadPage() {
         </div>
       </section>
 
-      <UnGoalsSection tone="dark" />
       <CircularEconomy />
-      <WoodAlternative />
+      <UnGoalsSection tone="light" showCta />
       <FinalCTA />
     </>
   );

@@ -50,7 +50,7 @@ export function Button(props: ButtonProps) {
   } = props;
 
   const classes = cn(
-    "focus-ring inline-flex items-center justify-center gap-2 rounded-[0.55rem] font-semibold tracking-[0.01em] transition-colors duration-200",
+    "focus-ring inline-flex items-center justify-center gap-2 rounded-[0.55rem] font-semibold tracking-[0.01em] transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-60",
     variants[variant],
     sizes[size],
     className,

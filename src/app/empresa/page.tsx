@@ -10,7 +10,7 @@ import { createMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata: Metadata = createMetadata({
   title: "Empresa",
   description:
-    "Más de 30 años transformando materiales. Conocé la trayectoria, infraestructura y valores de RECINDAR S.A.",
+    "Más de 30 años transformando materiales. Conocé la trayectoria, infraestructura y valores de REZINDAR S.A.",
   path: "/empresa",
   image: "/images/hero/hero-plant-interior.jpg",
 });
@@ -51,9 +51,9 @@ export default function EmpresaPage() {
       <PageHero
         eyebrow="Empresa"
         title="Más de 30 años transformando"
-        description="RECINDAR no es una startup ambiental nueva. Es una empresa industrial consolidada que convierte trayectoria en capacidad de transformación."
+        description="REZINDAR no es una startup ambiental nueva. Es una empresa industrial consolidada que convierte trayectoria en capacidad de transformación."
         image="/images/hero/hero-plant-interior.jpg"
-        imageAlt="Planta industrial RECINDAR"
+        imageAlt="Planta industrial REZINDAR"
       />
 
       <section className="section-pad">
@@ -61,11 +61,11 @@ export default function EmpresaPage() {
           <Reveal>
             <SectionHeading
               eyebrow="Quiénes somos"
-              title="Empresa de transformación de materiales y economía circular"
+              title="Empresa de transformación industrial de materiales y economía circular"
               description="Durante décadas aprendimos a transformar materiales. Hoy esa experiencia permite darle un nuevo destino a aquello que otros consideran residuo."
             />
             <p className="mt-5 text-base leading-relaxed text-muted">
-              En RECINDAR recuperamos materiales provenientes de procesos industriales y los
+              En REZINDAR recuperamos materiales provenientes de procesos industriales y los
               transformamos en nuevas soluciones destinadas a volver al circuito productivo. Porque
               construir el futuro también significa aprender a aprovechar mejor lo que ya tenemos.
             </p>
@@ -74,7 +74,7 @@ export default function EmpresaPage() {
             <div className="relative aspect-[4/5] overflow-hidden bg-petrol md:aspect-[5/4]">
               <Image
                 src="/images/process/tech-control-panel.jpg"
-                alt="Infraestructura tecnológica en planta RECINDAR"
+                alt="Infraestructura tecnológica en planta REZINDAR"
                 fill
                 className="object-cover"
                 sizes="(max-width:1024px) 100vw, 50vw"

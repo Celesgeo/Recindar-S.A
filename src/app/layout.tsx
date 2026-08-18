@@ -21,22 +21,23 @@ const sourceSans = Source_Sans_3({
 
 export const metadata: Metadata = {
   ...createMetadata({
-    title: "RECINDAR S.A. | Reciclaje industrial alineado a los ODS de la ONU",
+    title: "REZINDAR S.A. | Transformación industrial de materiales",
     description: siteConfig.description,
     path: "/",
   }),
   metadataBase: new URL(siteConfig.url),
   keywords: [
+    "gestión de residuos industriales",
     "reciclaje industrial Argentina",
-    "ODS ONU Agenda 2030",
-    "productos reciclados alineados ODS",
-    "disposición final de residuos industriales",
-    "reciclaje industrial La Rioja",
-    "material reciclado",
+    "valorización de residuos",
+    "recuperación de materiales",
+    "economía circular",
+    "materiales reciclados para construcción",
     "postes reciclados",
     "tablas recicladas",
     "deck reciclado",
-    "economía circular",
+    "transformación de residuos industriales",
+    "REZINDAR",
   ],
 };
 

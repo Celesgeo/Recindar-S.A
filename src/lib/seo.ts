@@ -17,7 +17,7 @@ export function createMetadata({
   noIndex?: boolean;
 }): Metadata {
   const url = `${siteConfig.url}${path}`;
-  const fullTitle = title.includes("RECINDAR") ? title : `${title} | RECINDAR S.A.`;
+  const fullTitle = title.includes("REZINDAR") ? title : `${title} | REZINDAR S.A.`;
 
   return {
     title: fullTitle,

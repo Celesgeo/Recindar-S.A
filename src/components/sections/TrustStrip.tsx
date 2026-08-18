@@ -1,23 +1,22 @@
 import { RecyclingMark } from "@/components/ui/RecyclingMark";
 import { Reveal } from "@/components/ui/Reveal";
-import { odsGoals } from "@/data/ods";
 
 const proofs = [
   {
-    label: "ONU · ODS",
-    text: "Compra alineada a la Agenda 2030",
-  },
-  {
     label: "30+ años",
-    text: "Trayectoria industrial en reciclaje",
+    text: "Trayectoria industrial con materiales y procesos",
   },
   {
     label: "B2B",
-    text: "Disposición final de residuos industriales",
+    text: "Soluciones para empresas generadoras",
   },
   {
-    label: "Línea Eco",
-    text: "Productos reciclados, térmicos y con flotabilidad",
+    label: "Planta",
+    text: "Infraestructura real de transformación",
+  },
+  {
+    label: "Productos",
+    text: "Materiales para construcción e infraestructura",
   },
 ];
 
@@ -26,21 +25,7 @@ export function TrustStrip() {
     <section className="border-y border-white/10 bg-petrol-deep">
       <div className="container-wide flex flex-col gap-8 py-8 lg:flex-row lg:items-center lg:justify-between">
         <Reveal>
-          <div className="flex flex-col gap-4">
-            <RecyclingMark size={64} />
-            <div className="flex flex-wrap gap-1.5" aria-label="ODS alineados">
-              {odsGoals.map((goal) => (
-                <span
-                  key={goal.id}
-                  title={`ODS ${goal.number}: ${goal.shortTitle}`}
-                  className="inline-flex h-7 min-w-7 items-center justify-center px-1.5 text-[0.65rem] font-bold text-white"
-                  style={{ backgroundColor: goal.color }}
-                >
-                  {goal.number}
-                </span>
-              ))}
-            </div>
-          </div>
+          <RecyclingMark size={64} />
         </Reveal>
         <div className="grid flex-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {proofs.map((item, index) => (

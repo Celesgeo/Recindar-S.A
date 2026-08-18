@@ -6,7 +6,7 @@ export function PageHero({
   title,
   description,
   image = "/images/hero/hero-industrial-yard.jpg",
-  imageAlt = "Infraestructura industrial RECINDAR",
+  imageAlt = "Infraestructura industrial REZINDAR",
 }: {
   eyebrow: string;
   title: string;

@@ -5,7 +5,6 @@ import { categoryLabels } from "@/data/site";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { formatSpecValue } from "@/lib/utils";
 
 export function ProductsPreview() {
   const products = getFeaturedProducts().slice(0, 6);
@@ -16,14 +15,14 @@ export function ProductsPreview() {
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <Reveal>
             <SectionHeading
-              eyebrow="Línea reciclada · ODS"
-              title="Productos reciclados alineados a la Agenda 2030"
-              description="Cada especificación de Eco Postes, Eco Tablas, Eco Deck o TEPLAC es una compra que contribuye a los Objetivos de Desarrollo Sostenible de la ONU."
+              eyebrow="Productos REZINDAR"
+              title="Materiales recuperados para volver a construir"
+              description="Eco Postes, Eco Tablas, Eco Deck y TEPLAC: productos desarrollados a partir de materiales transformados en planta."
             />
           </Reveal>
           <Reveal delay={100}>
             <Button href="/productos" variant="ghost">
-              Ver catálogo completo
+              Conocer productos
             </Button>
           </Reveal>
         </div>
@@ -54,19 +53,15 @@ export function ProductsPreview() {
                     </Link>
                   </h3>
                   <p className="mt-2 text-sm text-muted">{product.applications[0]}</p>
-                  <p className="mt-3 text-sm text-ink/80">
-                    {formatSpecValue(
-                      product.technicalProperties.mechanicalResistance ??
-                        product.advantages[0],
-                      product.advantages[0],
-                    )}
-                  </p>
+                  {product.recycledContent ? (
+                    <p className="mt-3 text-sm text-ink/80">{product.recycledContent}</p>
+                  ) : null}
                   <div className="mt-auto pt-5">
                     <Link
                       href={`/productos/${product.slug}`}
                       className="focus-ring text-sm font-semibold text-petrol underline-offset-4 hover:text-cyan hover:underline"
                     >
-                      Ver ficha técnica
+                      Ver producto →
                     </Link>
                   </div>
                 </div>

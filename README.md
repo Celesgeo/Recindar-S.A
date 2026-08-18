@@ -1,6 +1,6 @@
-# RECINDAR S.A.
+# REZINDAR S.A.
 
-Sitio corporativo de reciclaje industrial y productos reciclados.
+Sitio corporativo de transformación industrial de materiales y economía circular.
 
 ## Stack
 

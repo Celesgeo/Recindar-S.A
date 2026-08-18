@@ -1,41 +1,49 @@
 import type { Product } from "@/types";
-import { formatSpecValue } from "@/lib/utils";
+import { hasSpecValue } from "@/lib/utils";
 
 export function ProductSpecs({ product }: { product: Product }) {
   const specs = [
     {
       label: "Contenido reciclado",
-      value: formatSpecValue(product.technicalProperties.recycledContent ?? product.recycledContent),
+      value: product.technicalProperties.recycledContent ?? product.recycledContent,
     },
     {
       label: "Propiedad térmica",
-      value: formatSpecValue(product.technicalProperties.thermalProperties),
+      value: product.technicalProperties.thermalProperties,
     },
     {
       label: "Aislación",
-      value: formatSpecValue(product.technicalProperties.insulationProperties),
+      value: product.technicalProperties.insulationProperties,
     },
     {
       label: "Resistencia",
-      value: formatSpecValue(product.technicalProperties.mechanicalResistance),
+      value: product.technicalProperties.mechanicalResistance,
     },
     {
       label: "Resistencia a humedad",
-      value: formatSpecValue(product.technicalProperties.waterResistance),
+      value: product.technicalProperties.waterResistance,
     },
     {
       label: "Flotabilidad",
-      value: formatSpecValue(product.technicalProperties.buoyancy),
+      value: product.technicalProperties.buoyancy,
     },
     {
       label: "Mantenimiento",
-      value: formatSpecValue(product.technicalProperties.maintenance),
+      value: product.technicalProperties.maintenance,
     },
     {
       label: "Vida útil estimada",
-      value: formatSpecValue(product.technicalProperties.estimatedLifespan),
+      value: product.technicalProperties.estimatedLifespan,
     },
-  ];
+  ].filter((spec) => hasSpecValue(spec.value));
+
+  if (specs.length === 0) {
+    return (
+      <p className="text-sm leading-relaxed text-muted">
+        Las propiedades técnicas detalladas se encuentran disponibles bajo consulta comercial.
+      </p>
+    );
+  }
 
   return (
     <div className="grid gap-3 sm:grid-cols-2">

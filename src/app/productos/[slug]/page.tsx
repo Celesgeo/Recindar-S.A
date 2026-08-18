@@ -6,9 +6,9 @@ import { ProductSpecs } from "@/components/products/ProductSpecs";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 import { getProductBySlug, products } from "@/data/products";
-import { categoryLabels } from "@/data/site";
+import { categoryLabels, siteConfig } from "@/data/site";
 import { breadcrumbSchema, createMetadata, productSchema } from "@/lib/seo";
-import { formatSpecValue } from "@/lib/utils";
+import { hasSpecValue } from "@/lib/utils";
 
 export function generateStaticParams() {
   return products.map((product) => ({ slug: product.slug }));
@@ -39,6 +39,17 @@ export default async function ProductDetailPage({
   const { slug } = await params;
   const product = getProductBySlug(slug);
   if (!product) notFound();
+
+  const dimensionParts = [
+    product.dimensions?.length,
+    product.dimensions?.width,
+    product.dimensions?.thickness,
+    product.dimensions?.diameter,
+  ].filter(Boolean);
+
+  const whatsappHref = `https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(
+    `Hola REZINDAR, quisiera consultar por ${product.name}.`,
+  )}`;
 
   return (
     <>
@@ -84,28 +95,6 @@ export default async function ProductDetailPage({
             <h1 className="mt-3 font-display text-4xl md:text-5xl">{product.name}</h1>
             <p className="mt-4 text-base leading-relaxed text-muted">{product.description}</p>
 
-            <p className="mt-5 border border-gold/35 bg-off p-4 text-sm leading-relaxed text-ink/85">
-              <span className="font-semibold text-petrol">Agenda 2030 · ONU:</span> especificar
-              este producto reciclado es una decisión de compra alineada con los Objetivos de
-              Desarrollo Sostenible.
-            </p>
-
-            {(product.technicalProperties.thermalProperties ||
-              product.technicalProperties.buoyancy) && (
-              <div className="mt-5 flex flex-wrap gap-2">
-                {product.technicalProperties.thermalProperties ? (
-                  <span className="border border-cyan/30 bg-off px-3 py-1.5 text-xs font-bold uppercase tracking-[0.12em] text-petrol">
-                    {product.technicalProperties.thermalProperties}
-                  </span>
-                ) : null}
-                {product.technicalProperties.buoyancy ? (
-                  <span className="border border-green/30 bg-off px-3 py-1.5 text-xs font-bold uppercase tracking-[0.12em] text-green">
-                    {product.technicalProperties.buoyancy}
-                  </span>
-                ) : null}
-              </div>
-            )}
-
             {product.replacesWood ? (
               <p className="mt-5 border-l-2 border-gold pl-4 text-sm text-ink/85">
                 Una alternativa desarrollada para reducir la dependencia de madera en distintas
@@ -123,33 +112,40 @@ export default async function ProductDetailPage({
                 </Button>
               ) : (
                 <Button href="/contacto?motivo=tecnico" variant="ghost" size="lg">
-                  Solicitar documentación técnica
+                  Consultar ficha técnica
                 </Button>
               )}
+              <Button href={whatsappHref} variant="secondary" size="lg">
+                WhatsApp
+              </Button>
             </div>
 
             <dl className="mt-8 grid gap-4 border-t border-[color:var(--color-line)] pt-6 sm:grid-cols-2">
-              <div>
-                <dt className="text-xs uppercase tracking-[0.14em] text-muted">Medidas</dt>
-                <dd className="mt-1 text-sm text-ink">
-                  {[
-                    product.dimensions?.length,
-                    product.dimensions?.width,
-                    product.dimensions?.thickness,
-                    product.dimensions?.diameter,
-                  ]
-                    .filter(Boolean)
-                    .join(" · ") || formatSpecValue(null, "A confirmar")}
-                </dd>
-              </div>
-              <div>
-                <dt className="text-xs uppercase tracking-[0.14em] text-muted">Peso</dt>
-                <dd className="mt-1 text-sm text-ink">{formatSpecValue(product.weight)}</dd>
-              </div>
-              <div className="sm:col-span-2">
-                <dt className="text-xs uppercase tracking-[0.14em] text-muted">Composición</dt>
-                <dd className="mt-1 text-sm text-ink">{formatSpecValue(product.composition)}</dd>
-              </div>
+              {dimensionParts.length > 0 || hasSpecValue(product.dimensions?.notes) ? (
+                <div className={hasSpecValue(product.dimensions?.notes) ? "sm:col-span-2" : undefined}>
+                  <dt className="text-xs uppercase tracking-[0.14em] text-muted">Medidas</dt>
+                  <dd className="mt-1 text-sm text-ink">
+                    {dimensionParts.length > 0
+                      ? dimensionParts.join(" · ")
+                      : product.dimensions?.notes}
+                  </dd>
+                  {dimensionParts.length > 0 && hasSpecValue(product.dimensions?.notes) ? (
+                    <dd className="mt-1 text-sm text-muted">{product.dimensions?.notes}</dd>
+                  ) : null}
+                </div>
+              ) : null}
+              {hasSpecValue(product.weight) ? (
+                <div>
+                  <dt className="text-xs uppercase tracking-[0.14em] text-muted">Peso</dt>
+                  <dd className="mt-1 text-sm text-ink">{product.weight}</dd>
+                </div>
+              ) : null}
+              {hasSpecValue(product.composition) ? (
+                <div className="sm:col-span-2">
+                  <dt className="text-xs uppercase tracking-[0.14em] text-muted">Composición</dt>
+                  <dd className="mt-1 text-sm text-ink">{product.composition}</dd>
+                </div>
+              ) : null}
             </dl>
           </Reveal>
         </div>
@@ -159,10 +155,6 @@ export default async function ProductDetailPage({
         <div className="container-wide grid gap-10 lg:grid-cols-2">
           <div>
             <h2 className="font-display text-3xl">Propiedades técnicas</h2>
-            <p className="mt-3 text-sm text-muted">
-              Los campos técnicos están preparados. Los valores se publicarán cuando RECINDAR
-              aporte especificaciones verificadas.
-            </p>
             <div className="mt-6">
               <ProductSpecs product={product} />
             </div>

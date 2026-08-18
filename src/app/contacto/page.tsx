@@ -10,7 +10,7 @@ import { createMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata: Metadata = createMetadata({
   title: "Contacto",
   description:
-    "Contactá al equipo comercial de RECINDAR S.A. para cotizaciones de productos o gestión de residuos industriales.",
+    "Contactá al equipo comercial de REZINDAR S.A. para cotizaciones de productos o gestión de residuos industriales.",
   path: "/contacto",
 });
 
