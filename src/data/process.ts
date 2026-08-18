@@ -55,7 +55,7 @@ export const processSteps: ProcessStep[] = [
     order: 8,
     title: "Nueva aplicación",
     description: "El material vuelve al circuito productivo con una nueva vida útil.",
-    image: "/images/products/product-round-posts.jpg",
+    image: "/images/products/eco-poste-muestra.png",
   },
 ];
 

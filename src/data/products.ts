@@ -27,12 +27,12 @@ export const products: Product[] = [
     category: "postes",
     images: [
       {
-        src: "/images/products/eco-postes-redondos-planta.png",
-        alt: "Eco Postes redondos reciclados en planta REZINDAR",
+        src: "/images/products/eco-poste-muestra.png",
+        alt: "Muestra de Eco Poste redondo de material reciclado REZINDAR",
       },
       {
-        src: "/images/products/product-round-posts.jpg",
-        alt: "Detalle de Eco Poste redondo reciclado",
+        src: "/images/products/eco-poste-redondo-producto.png",
+        alt: "Eco Poste redondo reciclado para infraestructura",
       },
     ],
     dimensions: {
@@ -52,7 +52,7 @@ export const products: Product[] = [
       "Material reciclado",
       "Alternativa a madera en aplicaciones seleccionadas",
     ],
-    colors: ["Gris industrial", "Moteado reciclado"],
+    colors: ["Verde gris industrial", "Moteado reciclado"],
     certifications: [],
     datasheet: null,
     featured: true,
@@ -73,8 +73,12 @@ export const products: Product[] = [
     category: "postes",
     images: [
       {
-        src: "/images/products/eco-postes-redondos-planta.png",
-        alt: "Producción de Eco Postes redondos reciclados",
+        src: "/images/products/eco-poste-redondo-producto.png",
+        alt: "Eco Poste redondo reciclado 4 mts",
+      },
+      {
+        src: "/images/products/eco-poste-muestra.png",
+        alt: "Detalle de sección de Eco Poste reciclado REZINDAR",
       },
     ],
     dimensions: {
@@ -94,7 +98,7 @@ export const products: Product[] = [
       "Formato 4 mts",
       "Material reciclado",
     ],
-    colors: ["Gris industrial", "Moteado reciclado"],
+    colors: ["Verde gris industrial", "Moteado reciclado"],
     featured: true,
     replacesWood: true,
     seoTitle: "Eco Poste Redondo 4 mts reciclado | REZINDAR",
