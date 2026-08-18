@@ -6,7 +6,7 @@ export const siteConfig: SiteConfig = {
   tagline: "Transformamos materiales. Construimos futuro.",
   description:
     "Empresa argentina de transformación industrial de materiales y economía circular. Más de 30 años recuperando residuos industriales y fabricando soluciones para construcción e infraestructura.",
-  url: "https://recindar-sa-production.up.railway.app",
+  url: "https://rezindar-sa-production.up.railway.app",
   locale: "es_AR",
   phone: "+54 9 2304 58-1770",
   whatsapp: "5492304581770",

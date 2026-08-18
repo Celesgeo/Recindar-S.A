@@ -18,4 +18,4 @@ npm run dev
 ## Producción
 
 - GitHub: https://github.com/Celesgeo/Recindar-S.A
-- Web: https://recindar-sa-production.up.railway.app
+- Web: https://rezindar-sa-production.up.railway.app
