@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/sections/PageHero";
 import { ProcessFlow } from "@/components/sections/ProcessFlow";
+import { ProcessMedia } from "@/components/sections/ProcessMedia";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -111,6 +112,10 @@ export default function TecnologiaPage() {
                 </div>
               </Reveal>
             ))}
+          </div>
+
+          <div className="mt-10">
+            <ProcessMedia />
           </div>
         </div>
       </section>

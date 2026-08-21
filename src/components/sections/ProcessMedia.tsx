@@ -1,57 +1,39 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useState } from "react";
 import { mediaShowcase } from "@/data/process";
 import { cn } from "@/lib/utils";
 
 export function ProcessMedia() {
-  const items = mediaShowcase.videos;
+  const items = mediaShowcase.videos.filter((video) => video.available);
   const [active, setActive] = useState(0);
 
   useEffect(() => {
+    if (items.length < 2) return;
     const timer = window.setInterval(() => {
       setActive((current) => (current + 1) % items.length);
-    }, 5500);
+    }, 8000);
     return () => window.clearInterval(timer);
   }, [items.length]);
 
-  const current = items[active];
+  if (items.length === 0) return null;
+
+  const current = items[Math.min(active, items.length - 1)];
 
   return (
     <div className="overflow-hidden border border-[color:var(--color-line)] bg-white">
       <div className="grid lg:grid-cols-[1.3fr_0.7fr]">
         <div className="relative aspect-[16/10] bg-petrol-deep">
-          {current.available ? (
-            <video
-              key={current.src}
-              className="h-full w-full object-cover"
-              poster={current.poster}
-              controls
-              playsInline
-              preload="metadata"
-            >
-              <source src={current.src} type="video/mp4" />
-            </video>
-          ) : (
-            <>
-              <Image
-                src={current.poster}
-                alt={current.title}
-                fill
-                className="ken-burns object-cover"
-                sizes="(max-width:1024px) 100vw, 65vw"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-petrol-deep/80 via-transparent to-transparent" />
-              <div className="absolute bottom-5 left-5 right-5 text-white">
-                <p className="text-xs uppercase tracking-[0.18em] text-cyan-soft">
-                  Secuencia ilustrativa
-                </p>
-                <p className="mt-2 font-display text-2xl">{current.title}</p>
-                <p className="mt-1 max-w-xl text-sm text-white/75">{current.description}</p>
-              </div>
-            </>
-          )}
+          <video
+            key={current.src}
+            className="h-full w-full object-cover"
+            poster={current.poster}
+            controls
+            playsInline
+            preload="metadata"
+          >
+            <source src={current.src} type="video/mp4" />
+          </video>
         </div>
 
         <div className="flex flex-col justify-between p-5 md:p-6">
@@ -60,7 +42,7 @@ export function ProcessMedia() {
               Videos de proceso
             </p>
             <p className="mt-3 text-sm leading-relaxed text-muted">
-              Secuencias visuales del proceso industrial en planta.
+              Secuencias reales de planta, maquinaria y transformación.
             </p>
           </div>
 

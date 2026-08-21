@@ -47,6 +47,11 @@ const nextConfig: NextConfig = {
         destination: "/productos/eco-poste-cuadrado-3m",
         permanent: true,
       },
+      {
+        source: "/certificaciones",
+        destination: "/",
+        permanent: true,
+      },
     ];
   },
 };
