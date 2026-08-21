@@ -10,10 +10,10 @@ export function FloatingActions() {
   const isSolutions = pathname?.startsWith("/soluciones");
 
   const whatsappMessage = isProduct
-    ? "Hola REZINDAR, quisiera consultar por un producto."
+    ? "Hola REZINDARG, quisiera consultar por un producto."
     : isSolutions
-      ? "Hola REZINDAR, quisiera consultar por una solución para materiales/residuos de nuestra empresa."
-      : "Hola REZINDAR, quisiera hablar con un asesor.";
+      ? "Hola REZINDARG, quisiera consultar por una solución para materiales/residuos de nuestra empresa."
+      : "Hola REZINDARG, quisiera hablar con un asesor.";
 
   const whatsappHref = `https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(
     whatsappMessage,
@@ -37,7 +37,7 @@ export function FloatingActions() {
         href={whatsappHref}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp comercial REZINDAR"
+        aria-label="WhatsApp comercial REZINDARG"
         className="focus-ring inline-flex h-12 w-12 items-center justify-center rounded-full bg-[#1f6b4f] text-white shadow-[0_12px_30px_rgba(7,31,40,0.28)]"
       >
         <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">

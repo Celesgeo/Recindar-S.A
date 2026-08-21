@@ -8,7 +8,7 @@ import { createMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata: Metadata = createMetadata({
   title: "Productos",
   description:
-    "Productos REZINDAR para construcción e infraestructura: Eco Postes, Eco Tablas, Eco Deck y TEPLAC.",
+    "Productos REZINDARG para construcción e infraestructura: Eco Postes, Eco Tablas, Eco Deck y TEPLAC.",
   path: "/productos",
   image: "/images/products/product-deck-board.jpg",
 });
@@ -28,11 +28,11 @@ export default function ProductosPage() {
         }}
       />
       <PageHero
-        eyebrow="Productos REZINDAR"
+        eyebrow="Productos REZINDARG"
         title="Materiales recuperados para volver a construir"
         description="Eco Postes, Eco Tablas, Placa Eco Deck y TEPLAC: productos desarrollados a partir de materiales transformados en planta."
         image="/images/products/product-deck-board.jpg"
-        imageAlt="Productos REZINDAR para construcción"
+        imageAlt="Productos REZINDARG para construcción"
       />
 
       <section className="section-pad surface-off">

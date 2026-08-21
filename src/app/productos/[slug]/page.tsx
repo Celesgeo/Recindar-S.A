@@ -48,7 +48,7 @@ export default async function ProductDetailPage({
   ].filter(Boolean);
 
   const whatsappHref = `https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(
-    `Hola REZINDAR, quisiera consultar por ${product.name}.`,
+    `Hola REZINDARG, quisiera consultar por ${product.name}.`,
   )}`;
 
   return (

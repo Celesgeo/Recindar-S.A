@@ -1,4 +1,4 @@
-# REZINDAR S.A.
+# REZINDARG S.A.
 
 Sitio corporativo de transformación industrial de materiales y economía circular.
 

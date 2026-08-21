@@ -9,8 +9,8 @@ export function CompanyTimeline() {
         <Reveal>
           <SectionHeading
             eyebrow="Trayectoria"
-            title="Más de 30 años transformando"
-            description="Más de tres décadas trabajando con materiales, procesos industriales y soluciones que hoy forman parte de una nueva manera de entender los recursos."
+            title="Más de 40 años transformando"
+            description="Más de cuatro décadas trabajando con materiales, procesos industriales y soluciones que hoy forman parte de una nueva manera de entender los recursos."
           />
         </Reveal>
 

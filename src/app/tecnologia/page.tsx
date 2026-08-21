@@ -11,7 +11,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = createMetadata({
   title: "Tecnología que transforma",
   description:
-    "Infraestructura y procesos industriales de REZINDAR para convertir materiales recuperados en nuevos recursos.",
+    "Infraestructura y procesos industriales de REZINDARG para convertir materiales recuperados en nuevos recursos.",
   path: "/tecnologia",
   image: "/images/process/process-extrusion-line.jpg",
 });
@@ -19,15 +19,15 @@ export const metadata: Metadata = createMetadata({
 const infrastructureNotes = [
   {
     title: "Planta",
-    text: "Espacios e infraestructura destinados a recepción, procesamiento y transformación de materiales recuperados.",
+    text: "Operación en el Parque Industrial La Rioja, con infraestructura para recepción, procesamiento y transformación.",
   },
   {
-    title: "Procesamiento",
-    text: "Secuencia operativa industrial: preparación, transformación y obtención de nuevos materiales.",
+    title: "Capacidad",
+    text: "Procesamos entre 10 y 15 toneladas de material reciclado por día, transformándolo en productos de valor agregado.",
   },
   {
-    title: "Fabricación",
-    text: "Capacidad para convertir materiales recuperados en productos orientados a construcción e infraestructura.",
+    title: "Maquinaria",
+    text: "Rallador industrial de alta capacidad (1500 kg/h) y extrusora automática industrial (800 kg/h) con moldes para distintos productos.",
   },
 ];
 

@@ -1,7 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
 import { footerNavigation } from "@/data/navigation";
 import { siteConfig } from "@/data/site";
-import { RecyclingMark } from "@/components/ui/RecyclingMark";
 
 export function Footer() {
   return (
@@ -9,15 +9,23 @@ export function Footer() {
       <div className="container-wide section-pad !pb-10 !pt-16">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div>
-            <p className="font-display text-2xl tracking-[0.04em]">REZINDAR</p>
+            <div className="flex items-center gap-3">
+              {siteConfig.logo ? (
+                <Image
+                  src={siteConfig.logo}
+                  alt={`Logo ${siteConfig.legalName}`}
+                  width={52}
+                  height={52}
+                  className="h-[52px] w-[52px] rounded-full bg-white object-contain p-1"
+                />
+              ) : null}
+              <p className="font-display text-2xl tracking-[0.04em]">{siteConfig.name}</p>
+            </div>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-white/65">
-              Empresa argentina de reciclaje industrial y disposición final de residuos. Fabricamos
-              productos reciclados para la construcción.
+              Gestión de residuos industriales, reciclaje y economía circular. Fabricamos productos
+              reciclados para construcción e infraestructura.
             </p>
             <p className="mt-5 text-sm text-gold-soft">{siteConfig.tagline}</p>
-            <div className="mt-6">
-              <RecyclingMark size={58} />
-            </div>
           </div>
 
           <div>
@@ -61,6 +69,7 @@ export function Footer() {
               Contacto
             </p>
             <ul className="mt-4 space-y-2 text-sm text-white/75">
+              {siteConfig.address.street ? <li>{siteConfig.address.street}</li> : null}
               <li>
                 {siteConfig.address.locality}, {siteConfig.address.region}
               </li>
@@ -74,13 +83,23 @@ export function Footer() {
                   {siteConfig.phone}
                 </a>
               </li>
+              {siteConfig.phoneSecondary ? (
+                <li>
+                  <a
+                    className="focus-ring hover:text-white"
+                    href={`tel:${siteConfig.phoneSecondary}`}
+                  >
+                    {siteConfig.phoneSecondary}
+                  </a>
+                </li>
+              ) : null}
             </ul>
             <ul className="mt-6 space-y-2">
               {footerNavigation.legal.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="focus-ring text-sm text-white/55 hover:text-white"
+                    className="focus-ring text-sm text-white/55 transition-colors hover:text-white"
                   >
                     {item.label}
                   </Link>
@@ -90,11 +109,8 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/45 md:flex-row md:items-center md:justify-between">
-          <p>
-            © {new Date().getFullYear()} {siteConfig.legalName}. Todos los derechos reservados.
-          </p>
-          <p>Reciclaje industrial · Valorización de residuos · Materiales para construcción</p>
+        <div className="mt-12 border-t border-white/10 pt-6 text-xs text-white/45">
+          © {new Date().getFullYear()} {siteConfig.legalName}. Todos los derechos reservados.
         </div>
       </div>
     </footer>

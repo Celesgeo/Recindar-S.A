@@ -86,7 +86,7 @@ export const odsStrategy = {
   organization: "Organización de las Naciones Unidas (ONU)",
   headline: "Contribución a la economía circular",
   subheadline:
-    "Las actividades de recuperación y transformación de materiales desarrolladas por REZINDAR pueden contribuir a principios relacionados con producción responsable y economía circular. Estas acciones se relacionan con determinados Objetivos de Desarrollo Sostenible.",
+    "Las actividades de recuperación y transformación de materiales desarrolladas por REZINDARG pueden contribuir a principios relacionados con producción responsable y economía circular. Estas acciones se relacionan con determinados Objetivos de Desarrollo Sostenible.",
   disclaimer:
     "La referencia a los ODS no implica certificación, patrocinio, alianza ni aval oficial de Naciones Unidas.",
 };

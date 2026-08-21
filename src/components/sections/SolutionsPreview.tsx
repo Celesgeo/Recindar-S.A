@@ -26,7 +26,7 @@ export function SolutionsPreview() {
         <Reveal delay={120}>
           <SectionHeading
             eyebrow="Soluciones para empresas"
-            title="Gestioná materiales industriales con REZINDAR"
+            title="Gestioná materiales industriales con REZINDARG"
             description="Recibimos y procesamos determinados materiales provenientes de procesos industriales para transformarlos e incorporarlos nuevamente a un ciclo productivo."
           />
           <ul className="mt-6 space-y-3 text-sm text-muted">

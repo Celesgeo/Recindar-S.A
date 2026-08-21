@@ -3,37 +3,37 @@ import type { TimelineEvent } from "@/types";
 export const timeline: TimelineEvent[] = [
   {
     id: "experiencia",
-    title: "Más de 30 años de experiencia",
+    title: "Más de 40 años de experiencia",
     year: null,
     description:
-      "Más de tres décadas trabajando con materiales, procesos industriales y soluciones que hoy forman parte de una nueva manera de entender los recursos.",
+      "Más de cuatro décadas trabajando con materiales, procesos industriales y soluciones que hoy forman parte de una nueva manera de entender los recursos.",
   },
   {
-    id: "evolucion",
-    title: "Evolución industrial",
+    id: "expansión",
+    title: "Desarrollo en distintas provincias",
     year: null,
     description:
-      "Consolidación de capacidad operativa y vínculo con generadores industriales de materiales.",
+      "Operaciones desarrolladas en Buenos Aires (Pilar), Córdoba, San Luis y La Rioja, con foco en producción y gestión ambiental.",
   },
   {
     id: "tecnologia",
     title: "Incorporación de tecnología",
     year: null,
     description:
-      "Incorporación de infraestructura y líneas de procesamiento para transformar materiales recuperados.",
+      "Infraestructura industrial de triturado y extrusión para transformar materiales recuperados en productos de valor agregado.",
   },
   {
     id: "materiales",
-    title: "Transformación de nuevos materiales",
+    title: "Productos para construcción",
     year: null,
     description:
-      "Desarrollo de productos destinados a construcción e infraestructura a partir de materiales recuperados.",
+      "Desarrollo de postes, tablas, placas y elementos para cerramientos perimetrales a partir de materiales recuperados.",
   },
   {
     id: "hoy",
-    title: "REZINDAR hoy",
+    title: "REZINDARG hoy",
     year: null,
     description:
-      "Empresa de transformación industrial de materiales y economía circular, con foco B2B en gestión de residuos y productos.",
+      "Operación centralizada en el Parque Industrial La Rioja: gestión de residuos industriales, reciclaje y economía circular.",
   },
 ];

@@ -28,7 +28,7 @@ export const products: Product[] = [
     images: [
       {
         src: "/images/products/eco-poste-muestra.png",
-        alt: "Muestra de Eco Poste redondo de material reciclado REZINDAR",
+        alt: "Muestra de Eco Poste redondo de material reciclado REZINDARG",
       },
       {
         src: "/images/products/eco-poste-redondo-producto.png",
@@ -57,9 +57,9 @@ export const products: Product[] = [
     datasheet: null,
     featured: true,
     replacesWood: true,
-    seoTitle: "Eco Poste Redondo 3 mts reciclado | REZINDAR",
+    seoTitle: "Eco Poste Redondo 3 mts reciclado | REZINDARG",
     seoDescription:
-      "Eco Poste Redondo 3 mts de material reciclado para infraestructura. REZINDAR Argentina.",
+      "Eco Poste Redondo 3 mts de material reciclado para infraestructura. REZINDARG Argentina.",
   },
   {
     id: "eco-poste-redondo-4m",
@@ -78,7 +78,7 @@ export const products: Product[] = [
       },
       {
         src: "/images/products/eco-poste-muestra.png",
-        alt: "Detalle de sección de Eco Poste reciclado REZINDAR",
+        alt: "Detalle de sección de Eco Poste reciclado REZINDARG",
       },
     ],
     dimensions: {
@@ -101,9 +101,9 @@ export const products: Product[] = [
     colors: ["Verde gris industrial", "Moteado reciclado"],
     featured: true,
     replacesWood: true,
-    seoTitle: "Eco Poste Redondo 4 mts reciclado | REZINDAR",
+    seoTitle: "Eco Poste Redondo 4 mts reciclado | REZINDARG",
     seoDescription:
-      "Eco Poste Redondo 4 mts de material reciclado. Fabricación industrial REZINDAR.",
+      "Eco Poste Redondo 4 mts de material reciclado. Fabricación industrial REZINDARG.",
   },
   {
     id: "eco-poste-cuadrado-3m",
@@ -117,12 +117,16 @@ export const products: Product[] = [
     category: "postes",
     images: [
       {
-        src: "/images/products/eco-postes-cuadrados.png",
-        alt: "Eco Poste H 3 mts de material reciclado",
+        src: "/images/products/cerramiento-poste-h-tablas.png",
+        alt: "Cerramiento con Eco Poste H y Eco Tablas encastradas",
       },
       {
-        src: "/images/products/sistema-encastre-h.png",
-        alt: "Eco Poste H con Eco Tablas encastradas",
+        src: "/images/products/cerramiento-detalle-encastre-h.png",
+        alt: "Detalle del canal H del poste con tablas de cerramiento encastradas",
+      },
+      {
+        src: "/images/products/eco-postes-cuadrados.png",
+        alt: "Eco Postes H de material reciclado en planta",
       },
     ],
     dimensions: {
@@ -134,7 +138,7 @@ export const products: Product[] = [
     recycledContent: "Material reciclado",
     technicalProperties: { ...ecoBaseProperties },
     applications: [
-      "Encastre de Eco Tablas para cerramientos",
+      "Encastre de tablas de cerramiento",
       "Cercos y barreras perimetrales modulares",
       "Soportes y montajes de sección cuadrada",
     ],
@@ -143,31 +147,35 @@ export const products: Product[] = [
       "Formato 3 mts",
       "Material reciclado",
     ],
-    colors: ["Gris azulado industrial"],
+    colors: ["Gris industrial"],
     featured: true,
     replacesWood: true,
-    seoTitle: "Eco Poste H 3 mts para encastre de tablas | REZINDAR",
+    seoTitle: "Eco Poste H 3 mts para encastre de tablas | REZINDARG",
     seoDescription:
-      "Eco Poste H 3 mts: perfil de encastre para Eco Tablas y cerramientos modulares. REZINDAR.",
+      "Eco Poste H 3 mts: perfil de encastre para tablas de cerramiento. REZINDARG S.A.",
   },
   {
     id: "eco-tabla-cerramiento",
     slug: "eco-tabla-cerramiento",
-    name: "Eco Tabla",
+    name: "Tabla de cerramiento",
     sku: "ETC-200",
     shortDescription:
-      "Tabla de material reciclado para encastre en Eco Poste H; cerramientos y otros usos constructivos.",
+      "Tabla de material reciclado para encastrar en Eco Poste H; cerramientos y otros usos.",
     description:
-      "Eco Tabla en material reciclado, diseñada para encastrarse en el canal H del Eco Poste H. Su uso principal es el cerramiento modular (cercos y barreras), y también puede aplicarse en divisiones, paneles horizontales y otros montajes según proyecto.",
+      "Tabla de cerramiento en material reciclado, diseñada para deslizarse en el canal H del Eco Poste H. Uso principal en cercos y barreras perimetrales; también aplicable a divisiones, paneles horizontales y otros montajes según proyecto.",
     category: "tablas",
     images: [
       {
-        src: "/images/products/sistema-encastre-h.png",
-        alt: "Eco Tablas recicladas encastradas en Eco Poste H",
+        src: "/images/products/cerramiento-poste-h-tablas.png",
+        alt: "Tablas de cerramiento encastradas en postes H",
       },
       {
-        src: "/images/products/eco-tabla-maciza.png",
-        alt: "Detalle de Eco Tabla reciclada REZINDAR",
+        src: "/images/products/cerramiento-detalle-encastre-h.png",
+        alt: "Detalle de encastre de tabla de cerramiento en poste H",
+      },
+      {
+        src: "/images/products/sistema-encastre-h.png",
+        alt: "Sistema de encastre H con tablas",
       },
     ],
     dimensions: {
@@ -190,12 +198,12 @@ export const products: Product[] = [
       "Versátil según proyecto",
       "Material reciclado",
     ],
-    colors: ["Gris verdoso", "Carbón moteado"],
+    colors: ["Gris industrial"],
     featured: true,
     replacesWood: true,
-    seoTitle: "Eco Tabla reciclada para cerramiento y otros usos | REZINDAR",
+    seoTitle: "Tabla de cerramiento reciclada | REZINDARG",
     seoDescription:
-      "Eco Tabla reciclada: encastre en Eco Poste H para cerramientos y usos constructivos. REZINDAR.",
+      "Tabla de cerramiento reciclada para encastre en Eco Poste H. REZINDARG S.A.",
   },
   {
     id: "eco-tabla-maciza",
@@ -238,9 +246,9 @@ export const products: Product[] = [
     colors: ["Teal gris industrial"],
     featured: true,
     replacesWood: true,
-    seoTitle: "Eco Tabla Maciza reciclada | REZINDAR",
+    seoTitle: "Eco Tabla Maciza reciclada | REZINDARG",
     seoDescription:
-      "Eco Tabla Maciza reciclada de aproximadamente 2 mts. REZINDAR Argentina.",
+      "Eco Tabla Maciza reciclada de aproximadamente 2 mts. REZINDARG Argentina.",
   },
   {
     id: "teplac",
@@ -293,9 +301,9 @@ export const products: Product[] = [
     ],
     featured: true,
     replacesWood: false,
-    seoTitle: "TEPLAC placa reciclada | REZINDAR",
+    seoTitle: "TEPLAC placa reciclada | REZINDARG",
     seoDescription:
-      "TEPLAC: placa reciclada a partir de cartulina y envases multicapa. REZINDAR.",
+      "TEPLAC: placa reciclada a partir de cartulina y envases multicapa. REZINDARG.",
   },
   {
     id: "placa-eco-deck",
@@ -332,9 +340,9 @@ export const products: Product[] = [
     colors: ["Carbón", "Gris industrial"],
     featured: true,
     replacesWood: true,
-    seoTitle: "Placa Eco Deck reciclada | REZINDAR",
+    seoTitle: "Placa Eco Deck reciclada | REZINDARG",
     seoDescription:
-      "Placa Eco Deck de material reciclado. REZINDAR Argentina.",
+      "Placa Eco Deck de material reciclado. REZINDARG Argentina.",
   },
 ];
 

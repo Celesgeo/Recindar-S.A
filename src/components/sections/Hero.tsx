@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
-import { RecyclingMark } from "@/components/ui/RecyclingMark";
 import { siteConfig } from "@/data/site";
 
 export function Hero() {
@@ -22,8 +21,17 @@ export function Hero() {
 
       <div className="container-wide relative flex min-h-[100svh] flex-col justify-end pb-16 pt-32 md:justify-center md:pb-24 md:pt-28">
         <Reveal>
-          <div className="mb-8 flex flex-wrap items-center gap-5">
-            <RecyclingMark size={72} />
+          <div className="mb-8 flex flex-wrap items-center gap-4">
+            {siteConfig.logo ? (
+              <Image
+                src={siteConfig.logo}
+                alt={`Logo ${siteConfig.legalName}`}
+                width={72}
+                height={72}
+                className="h-[72px] w-[72px] rounded-full bg-white object-contain p-1.5"
+                priority
+              />
+            ) : null}
             <p className="font-display text-2xl tracking-[0.08em] text-white md:text-3xl">
               {siteConfig.name}
             </p>
@@ -37,7 +45,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/80 md:text-lg">
-            Más de 30 años recuperando y transformando materiales industriales en soluciones para
+            Más de 40 años recuperando y transformando materiales industriales en soluciones para
             construcción e infraestructura.
           </p>
 

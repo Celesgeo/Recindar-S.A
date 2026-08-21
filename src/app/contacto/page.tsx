@@ -10,7 +10,7 @@ import { createMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata: Metadata = createMetadata({
   title: "Contacto",
   description:
-    "Contactá al equipo comercial de REZINDAR S.A. para cotizaciones de productos o gestión de residuos industriales.",
+    "Contactá al equipo comercial de REZINDARG S.A. para cotizaciones de productos o gestión de residuos industriales.",
   path: "/contacto",
 });
 
@@ -54,17 +54,27 @@ export default function ContactoPage() {
               </li>
               <li>
                 <span className="block text-xs font-bold uppercase tracking-[0.14em] text-gold">
-                  Teléfono / WhatsApp
+                  Teléfonos
                 </span>
-                <a className="focus-ring mt-1 inline-block text-ink hover:text-cyan" href={`tel:${siteConfig.phone}`}>
+                <a className="focus-ring mt-1 block text-ink hover:text-cyan" href={`tel:${siteConfig.phone}`}>
                   {siteConfig.phone}
                 </a>
+                {siteConfig.phoneSecondary ? (
+                  <a
+                    className="focus-ring mt-1 block text-ink hover:text-cyan"
+                    href={`tel:${siteConfig.phoneSecondary}`}
+                  >
+                    {siteConfig.phoneSecondary}
+                  </a>
+                ) : null}
               </li>
               <li>
                 <span className="block text-xs font-bold uppercase tracking-[0.14em] text-gold">
                   Ubicación
                 </span>
                 <p className="mt-1 text-ink">
+                  {siteConfig.address.street}
+                  <br />
                   {siteConfig.address.locality}, {siteConfig.address.region},{" "}
                   {siteConfig.address.country}
                 </p>

@@ -4,7 +4,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 const flow = [
   "Industria",
   "Material descartado",
-  "REZINDAR",
+  "REZINDARG",
   "Transformación",
   "Nuevo recurso",
   "Nueva vida útil",
@@ -19,7 +19,7 @@ export function CircularEconomy() {
             tone="dark"
             eyebrow="Economía circular en acción"
             title="De residuo a recurso"
-            description="REZINDAR recupera materiales de procesos industriales y los convierte en recursos capaces de volver al circuito productivo."
+            description="REZINDARG recupera materiales de procesos industriales y los convierte en recursos capaces de volver al circuito productivo."
           />
         </Reveal>
 

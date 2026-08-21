@@ -1,6 +1,7 @@
+import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
-import { RecyclingMark } from "@/components/ui/RecyclingMark";
+import { siteConfig } from "@/data/site";
 
 export function FinalCTA() {
   return (
@@ -28,7 +29,15 @@ export function FinalCTA() {
                   </Button>
                 </div>
               </div>
-              <RecyclingMark size={88} />
+              {siteConfig.logo ? (
+                <Image
+                  src={siteConfig.logo}
+                  alt={`Logo ${siteConfig.legalName}`}
+                  width={88}
+                  height={88}
+                  className="h-[88px] w-[88px] rounded-full bg-white object-contain p-2"
+                />
+              ) : null}
             </div>
           </div>
         </Reveal>

@@ -17,7 +17,7 @@ export function createMetadata({
   noIndex?: boolean;
 }): Metadata {
   const url = `${siteConfig.url}${path}`;
-  const fullTitle = title.includes("REZINDAR") ? title : `${title} | REZINDAR S.A.`;
+  const fullTitle = title.includes("REZINDARG") ? title : `${title} | REZINDARG S.A.`;
 
   return {
     title: fullTitle,
@@ -62,13 +62,15 @@ export function organizationSchema() {
     description: siteConfig.description,
     url: siteConfig.url,
     email: siteConfig.email,
-    telephone: siteConfig.phone,
+    telephone: [siteConfig.phone, siteConfig.phoneSecondary].filter(Boolean),
     address: {
       "@type": "PostalAddress",
+      streetAddress: siteConfig.address.street,
       addressLocality: siteConfig.address.locality,
       addressRegion: siteConfig.address.region,
       addressCountry: siteConfig.address.country,
     },
+    logo: siteConfig.logo ? `${siteConfig.url}${siteConfig.logo}` : undefined,
     areaServed: "AR",
     slogan: siteConfig.tagline,
   };

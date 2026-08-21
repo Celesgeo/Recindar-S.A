@@ -21,7 +21,7 @@ export function WoodAlternative() {
               text: "Materiales que salen del proceso productivo y necesitan un destino responsable.",
             },
             {
-              title: "Tecnología REZINDAR",
+              title: "Tecnología REZINDARG",
               text: "Infraestructura y procesos para clasificar, procesar y transformar.",
             },
             {

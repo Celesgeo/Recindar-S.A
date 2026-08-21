@@ -113,9 +113,12 @@ export interface SiteConfig {
   url: string;
   locale: string;
   phone: string;
+  phoneSecondary?: string;
   whatsapp: string;
   email: string;
+  logo?: string;
   address: {
+    street?: string;
     locality: string;
     region: string;
     country: string;

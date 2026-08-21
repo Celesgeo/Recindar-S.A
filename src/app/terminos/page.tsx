@@ -5,7 +5,7 @@ import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = createMetadata({
   title: "Términos de uso",
-  description: "Términos de uso del sitio web corporativo de REZINDAR S.A.",
+  description: "Términos de uso del sitio web corporativo de REZINDARG S.A.",
   path: "/terminos",
   noIndex: true,
 });
@@ -33,7 +33,7 @@ export default function TerminosPage() {
             solas una oferta vinculante.
           </p>
           <p>
-            REZINDAR podrá actualizar estos términos y el contenido del sitio sin previo aviso
+            REZINDARG podrá actualizar estos términos y el contenido del sitio sin previo aviso
             para reflejar mejoras, validaciones técnicas o cambios comerciales.
           </p>
         </div>

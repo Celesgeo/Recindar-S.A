@@ -9,7 +9,7 @@ import { createMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata: Metadata = createMetadata({
   title: "Documentación técnica",
   description:
-    "Especificaciones y documentación técnica de materiales y productos REZINDAR disponibles para consulta comercial.",
+    "Especificaciones y documentación técnica de materiales y productos REZINDARG disponibles para consulta comercial.",
   path: "/certificaciones",
 });
 

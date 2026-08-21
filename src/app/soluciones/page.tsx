@@ -13,7 +13,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = createMetadata({
   title: "Soluciones para empresas",
   description:
-    "Gestión y recuperación de materiales industriales. REZINDAR ofrece soluciones B2B para transformar residuos de proceso en nuevos recursos.",
+    "Gestión y recuperación de materiales industriales. REZINDARG ofrece soluciones B2B para transformar residuos de proceso en nuevos recursos.",
   path: "/soluciones",
   image: "/images/process/process-receiving-yard.jpg",
 });
@@ -34,7 +34,7 @@ export default function SolucionesPage() {
       />
       <PageHero
         eyebrow="Soluciones para empresas"
-        title="Gestionar residuos con REZINDAR"
+        title="Gestionar residuos con REZINDARG"
         description={`${siteConfig.name} ofrece recepción, evaluación y transformación de determinados materiales provenientes de procesos productivos.`}
         image="/images/process/process-receiving-yard.jpg"
         imageAlt="Recepción de materiales industriales"

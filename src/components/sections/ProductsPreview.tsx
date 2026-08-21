@@ -15,9 +15,9 @@ export function ProductsPreview() {
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <Reveal>
             <SectionHeading
-              eyebrow="Productos REZINDAR"
-              title="Materiales recuperados para volver a construir"
-              description="Eco Postes, Eco Tablas, Eco Deck y TEPLAC: productos desarrollados a partir de materiales transformados en planta."
+              eyebrow="Productos REZINDARG"
+              title="Postes H, tablas de cerramiento y más"
+              description="Sistema modular de encastre, postes redondos, placas y soluciones para construcción e infraestructura."
             />
           </Reveal>
           <Reveal delay={100}>

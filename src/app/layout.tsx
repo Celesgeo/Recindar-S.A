@@ -21,7 +21,7 @@ const sourceSans = Source_Sans_3({
 
 export const metadata: Metadata = {
   ...createMetadata({
-    title: "REZINDAR S.A. | Transformación industrial de materiales",
+    title: "REZINDARG S.A. | Transformación industrial de materiales",
     description: siteConfig.description,
     path: "/",
   }),
@@ -37,7 +37,9 @@ export const metadata: Metadata = {
     "tablas recicladas",
     "deck reciclado",
     "transformación de residuos industriales",
-    "REZINDAR",
+    "REZINDARG",
+    "REZINDARG S.A.",
+    "Parque Industrial La Rioja",
   ],
 };
 

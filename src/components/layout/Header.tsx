@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { mainNavigation } from "@/data/navigation";
@@ -32,30 +33,48 @@ export function Header() {
         <Link
           href="/"
           aria-label={`${siteConfig.legalName} inicio`}
+          className="flex items-center gap-3"
           style={{ color: "#071f28", textDecoration: "none" }}
         >
-          <div
-            style={{
-              fontFamily: "var(--font-syne), sans-serif",
-              fontSize: "26px",
-              fontWeight: 700,
-              color: "#071f28",
-              lineHeight: 1,
-            }}
-          >
-            {siteConfig.name}
-          </div>
-          <div
-            style={{
-              marginTop: "4px",
-              fontSize: "11px",
-              fontWeight: 700,
-              letterSpacing: "0.16em",
-              textTransform: "uppercase",
-              color: "#9a7a2f",
-            }}
-          >
-            S.A. · Transformación industrial
+          {siteConfig.logo ? (
+            <Image
+              src={siteConfig.logo}
+              alt=""
+              width={48}
+              height={48}
+              style={{
+                width: 48,
+                height: 48,
+                borderRadius: "999px",
+                objectFit: "contain",
+                background: "#fff",
+              }}
+            />
+          ) : null}
+          <div>
+            <div
+              style={{
+                fontFamily: "var(--font-syne), sans-serif",
+                fontSize: "22px",
+                fontWeight: 700,
+                color: "#071f28",
+                lineHeight: 1,
+              }}
+            >
+              {siteConfig.name}
+            </div>
+            <div
+              style={{
+                marginTop: "4px",
+                fontSize: "10px",
+                fontWeight: 700,
+                letterSpacing: "0.14em",
+                textTransform: "uppercase",
+                color: "#9a7a2f",
+              }}
+            >
+              S.A. · Economía circular
+            </div>
           </div>
         </Link>
 

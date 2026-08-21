@@ -21,9 +21,9 @@ export function Pillars() {
     <section className="surface-petrol grain relative overflow-hidden section-pad">
       <div className="container-wide relative grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
         <Reveal>
-          <AnimatedCounter value={30} suffix="+" label="años de trayectoria industrial" />
+          <AnimatedCounter value={40} suffix="+" label="años de trayectoria industrial" />
           <p className="mt-8 max-w-md text-base leading-relaxed text-white/75">
-            Tres décadas trabajando con materiales, procesos y soluciones industriales.
+            Más de cuatro décadas trabajando con materiales, procesos y soluciones industriales.
           </p>
           <p className="mt-4 text-sm uppercase tracking-[0.18em] text-gold-soft">
             Transformamos materiales. Construimos futuro.

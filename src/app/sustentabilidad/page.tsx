@@ -10,7 +10,7 @@ import { createMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata: Metadata = createMetadata({
   title: "Economía circular y sustentabilidad",
   description:
-    "La economía circular en REZINDAR es consecuencia del proceso industrial: recuperación, transformación y fabricación de nuevos materiales.",
+    "La economía circular en REZINDARG es consecuencia del proceso industrial: recuperación, transformación y fabricación de nuevos materiales.",
   path: "/sustentabilidad",
   image: "/images/process/process-shredded-material.jpg",
 });
@@ -47,7 +47,7 @@ export default function SustentabilidadPage() {
       <PageHero
         eyebrow="Economía circular"
         title="Contribución a la economía circular"
-        description="Las actividades de recuperación y transformación de materiales desarrolladas por REZINDAR pueden contribuir a principios relacionados con producción responsable y economía circular."
+        description="Las actividades de recuperación y transformación de materiales desarrolladas por REZINDARG pueden contribuir a principios relacionados con producción responsable y economía circular."
         image="/images/process/process-shredded-material.jpg"
         imageAlt="Materiales industriales en proceso de transformación"
       />

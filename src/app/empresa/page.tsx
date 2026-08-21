@@ -6,11 +6,12 @@ import { FinalCTA } from "@/components/sections/FinalCTA";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { createMetadata, breadcrumbSchema } from "@/lib/seo";
+import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = createMetadata({
   title: "Empresa",
   description:
-    "Más de 30 años transformando materiales. Conocé la trayectoria, infraestructura y valores de REZINDAR S.A.",
+    "Más de 40 años transformando materiales. Conocé la trayectoria, infraestructura y valores de REZINDARG S.A. en el Parque Industrial La Rioja.",
   path: "/empresa",
   image: "/images/hero/hero-plant-interior.jpg",
 });
@@ -18,19 +19,19 @@ export const metadata: Metadata = createMetadata({
 const values = [
   {
     title: "Trayectoria",
-    text: "Experiencia industrial acumulada durante décadas, no una marca improvisada.",
+    text: "Más de 40 años de experiencia industrial en gestión y valorización de materiales.",
   },
   {
     title: "Transformación",
-    text: "Todo material recuperado debe volver a tener una utilidad.",
+    text: "Todo material recuperado debe volver a tener una utilidad productiva.",
   },
   {
     title: "Tecnología",
-    text: "Infraestructura real para procesar y fabricar con seriedad industrial.",
+    text: "Infraestructura real de triturado y extrusión para fabricar con seriedad industrial.",
   },
   {
     title: "Confianza",
-    text: "Comunicación clara, sin exageraciones y con respaldo técnico verificable.",
+    text: "Gestión, tratamiento, valorización y trazabilidad de residuos industriales.",
   },
 ];
 
@@ -50,10 +51,10 @@ export default function EmpresaPage() {
       />
       <PageHero
         eyebrow="Empresa"
-        title="Más de 30 años transformando"
-        description="REZINDAR no es una startup ambiental nueva. Es una empresa industrial consolidada que convierte trayectoria en capacidad de transformación."
+        title="Más de 40 años transformando"
+        description={`${siteConfig.legalName} es una empresa industrial consolidada: gestión de residuos, reciclaje y economía circular desde el Parque Industrial La Rioja.`}
         image="/images/hero/hero-plant-interior.jpg"
-        imageAlt="Planta industrial REZINDAR"
+        imageAlt={`Planta industrial ${siteConfig.name}`}
       />
 
       <section className="section-pad">
@@ -61,20 +62,20 @@ export default function EmpresaPage() {
           <Reveal>
             <SectionHeading
               eyebrow="Quiénes somos"
-              title="Empresa de transformación industrial de materiales y economía circular"
-              description="Durante décadas aprendimos a transformar materiales. Hoy esa experiencia permite darle un nuevo destino a aquello que otros consideran residuo."
+              title="Gestión de residuos industriales, reciclaje y economía circular"
+              description="Especialistas en gestión, tratamiento, transporte, valorización y trazabilidad de residuos industriales y materiales recuperables."
             />
             <p className="mt-5 text-base leading-relaxed text-muted">
-              En REZINDAR recuperamos materiales provenientes de procesos industriales y los
-              transformamos en nuevas soluciones destinadas a volver al circuito productivo. Porque
-              construir el futuro también significa aprender a aprovechar mejor lo que ya tenemos.
+              En {siteConfig.name} recuperamos materiales provenientes de procesos industriales y
+              los transformamos en nuevas soluciones para construcción e infraestructura. Operamos
+              en {siteConfig.address.street}.
             </p>
           </Reveal>
           <Reveal delay={120}>
             <div className="relative aspect-[4/5] overflow-hidden bg-petrol md:aspect-[5/4]">
               <Image
                 src="/images/process/tech-control-panel.jpg"
-                alt="Infraestructura tecnológica en planta REZINDAR"
+                alt={`Infraestructura tecnológica en planta ${siteConfig.name}`}
                 fill
                 className="object-cover"
                 sizes="(max-width:1024px) 100vw, 50vw"
