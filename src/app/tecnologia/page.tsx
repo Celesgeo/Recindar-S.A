@@ -14,7 +14,7 @@ export const metadata: Metadata = createMetadata({
   description:
     "Infraestructura y procesos industriales de REZINDARG para convertir materiales recuperados en nuevos recursos.",
   path: "/tecnologia",
-  image: "/images/process/process-extrusion-line.jpg",
+  image: "/images/process/real-planta-cinta.jpg",
 });
 
 const infrastructureNotes = [
@@ -34,20 +34,20 @@ const infrastructureNotes = [
 
 const plantImages = [
   {
-    src: "/images/hero/hero-plant-interior.jpg",
-    alt: "Interior de planta industrial",
+    src: "/images/process/real-planta-cinta.jpg",
+    alt: "Cinta de material en planta",
   },
   {
-    src: "/images/process/tech-shredder-hopper.jpg",
-    alt: "Sistema de triturado",
+    src: "/images/process/real-patio-cinta.jpg",
+    alt: "Cinta de recepción en patio",
   },
   {
-    src: "/images/process/tech-control-panel.jpg",
-    alt: "Panel de control industrial",
+    src: "/images/process/real-carga-maquinaria.jpg",
+    alt: "Maquinaria de carga en operación",
   },
   {
-    src: "/images/process/process-extrusion-line.jpg",
-    alt: "Línea de extrusión y transformación",
+    src: "/images/process/planta-yard-materiales.png",
+    alt: "Materiales en patio de planta",
   },
 ];
 
@@ -69,8 +69,8 @@ export default function TecnologiaPage() {
         eyebrow="Tecnología que transforma"
         title="Infraestructura y procesos para convertir materiales recuperados"
         description={`${siteConfig.name} cuenta con infraestructura industrial destinada al procesamiento y transformación de materiales recuperados.`}
-        image="/images/process/process-extrusion-line.jpg"
-        imageAlt="Línea de transformación industrial"
+        image="/images/process/real-planta-cinta.jpg"
+        imageAlt="Operación real en planta REZINDARG"
       />
 
       <section className="section-pad">
@@ -95,13 +95,13 @@ export default function TecnologiaPage() {
             <SectionHeading
               eyebrow="Planta"
               title="Infraestructura visible"
-              description="Fotografías reales de maquinaria, paneles de control, triturado y líneas de transformación."
+              description="Imágenes reales de la operación en planta y patio: cinta, carga y materiales en proceso."
             />
           </Reveal>
-          <div className="mt-10 grid gap-4 md:grid-cols-2">
+          <div className="mt-10 grid gap-4 sm:grid-cols-2">
             {plantImages.map((image, index) => (
               <Reveal key={image.src} delay={index * 70}>
-                <div className="relative aspect-[16/10] overflow-hidden bg-petrol">
+                <div className="relative aspect-[4/5] overflow-hidden bg-petrol md:aspect-[5/6]">
                   <Image
                     src={image.src}
                     alt={image.alt}

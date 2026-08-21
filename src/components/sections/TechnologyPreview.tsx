@@ -21,10 +21,10 @@ export function TechnologyPreview() {
           <Reveal>
             <div className="relative min-h-[360px] overflow-hidden bg-petrol md:min-h-[480px]">
               <Image
-                src="/images/process/process-extrusion-line.jpg"
-                alt="Línea industrial de transformación de materiales"
+                src="/images/process/real-planta-cinta.jpg"
+                alt="Cinta de material en operación real de planta"
                 fill
-                className="object-cover"
+                className="object-cover object-center"
                 sizes="(max-width:1024px) 100vw, 60vw"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-petrol-deep/70 to-transparent" />
@@ -39,10 +39,10 @@ export function TechnologyPreview() {
             <Reveal delay={100}>
               <div className="relative aspect-[16/10] overflow-hidden bg-petrol">
                 <Image
-                  src="/images/process/tech-control-panel.jpg"
-                  alt="Panel de control de maquinaria industrial"
+                  src="/images/process/real-carga-maquinaria.jpg"
+                  alt="Maquinaria de carga en planta"
                   fill
-                  className="object-cover"
+                  className="object-cover object-center"
                   sizes="(max-width:1024px) 100vw, 40vw"
                 />
               </div>
@@ -50,10 +50,10 @@ export function TechnologyPreview() {
             <Reveal delay={180}>
               <div className="relative aspect-[16/10] overflow-hidden bg-petrol">
                 <Image
-                  src="/images/process/tech-shredder-hopper.jpg"
-                  alt="Tolva y sistema de triturado industrial"
+                  src="/images/process/real-patio-cinta.jpg"
+                  alt="Cinta de recepción de material en patio"
                   fill
-                  className="object-cover"
+                  className="object-cover object-center"
                   sizes="(max-width:1024px) 100vw, 40vw"
                 />
               </div>
