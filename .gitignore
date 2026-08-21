@@ -58,3 +58,9 @@ tsconfig.tsbuildinfo
 
 # private source assets (never publish originals)
 public/images/raw/
+
+# videos en bandeja de entrada (se publican luego en public/videos/)
+/videos/*
+!/videos/LEEME.txt
+!/videos/.gitkeep
+/videos/_frames/

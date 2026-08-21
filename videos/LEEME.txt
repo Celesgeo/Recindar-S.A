@@ -1,0 +1,13 @@
+# Subí acá tus videos (MP4 recomendado)
+
+Cuando estén listos, avisame y yo:
+1. Los paso a public/videos/ (para que el sitio los sirva)
+2. Los activo en la página Tecnología
+
+Nombres sugeridos:
+- planta.mp4
+- proceso.mp4
+- maquinaria.mp4
+- cerramiento.mp4
+
+Formatos OK: .mp4 .mov .webm

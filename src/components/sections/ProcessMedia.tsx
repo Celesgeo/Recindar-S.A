@@ -12,7 +12,7 @@ export function ProcessMedia() {
     if (items.length < 2) return;
     const timer = window.setInterval(() => {
       setActive((current) => (current + 1) % items.length);
-    }, 8000);
+    }, 10000);
     return () => window.clearInterval(timer);
   }, [items.length]);
 
@@ -22,11 +22,11 @@ export function ProcessMedia() {
 
   return (
     <div className="overflow-hidden border border-[color:var(--color-line)] bg-white">
-      <div className="grid lg:grid-cols-[1.3fr_0.7fr]">
-        <div className="relative aspect-[16/10] bg-petrol-deep">
+      <div className="grid lg:grid-cols-[1.15fr_0.85fr]">
+        <div className="relative flex aspect-[9/14] max-h-[640px] items-center justify-center bg-petrol-deep sm:aspect-[4/5] lg:aspect-auto lg:min-h-[480px]">
           <video
             key={current.src}
-            className="h-full w-full object-cover"
+            className="h-full max-h-[640px] w-full object-contain"
             poster={current.poster}
             controls
             playsInline
@@ -42,8 +42,10 @@ export function ProcessMedia() {
               Videos de proceso
             </p>
             <p className="mt-3 text-sm leading-relaxed text-muted">
-              Secuencias reales de planta, maquinaria y transformación.
+              Secuencias reales de planta, carga de material y operación en patio.
             </p>
+            <p className="mt-4 font-display text-2xl text-ink">{current.title}</p>
+            <p className="mt-2 text-sm text-muted">{current.description}</p>
           </div>
 
           <ul className="mt-6 space-y-2">
