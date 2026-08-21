@@ -64,3 +64,6 @@ public/images/raw/
 !/videos/LEEME.txt
 !/videos/.gitkeep
 /videos/_frames/
+
+# no dejar mp4 sueltos en la raíz
+/*.mp4
