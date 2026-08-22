@@ -14,7 +14,7 @@ export const metadata: Metadata = createMetadata({
   description:
     "Infraestructura y procesos industriales de REZINDARG para convertir materiales recuperados en nuevos recursos.",
   path: "/tecnologia",
-  image: "/images/products/eco-postes-redondos-planta.png",
+  image: "/images/process/planta-yard-materiales.png",
 });
 
 const infrastructureNotes = [
@@ -34,20 +34,20 @@ const infrastructureNotes = [
 
 const plantImages = [
   {
-    src: "/images/hero/hero-plant-interior.jpg",
-    alt: "Interior de planta industrial",
+    src: "/images/process/planta-yard-materiales.png",
+    alt: "Patio de planta con materiales",
   },
   {
-    src: "/images/process/tech-shredder-hopper.jpg",
-    alt: "Sistema de triturado",
-  },
-  {
-    src: "/images/process/tech-control-panel.jpg",
-    alt: "Panel de control industrial",
+    src: "/images/products/eco-postes-redondos-planta.png",
+    alt: "Postes fabricados en planta",
   },
   {
     src: "/images/products/eco-tabla-maciza.png",
-    alt: "Tablas y perfiles transformados en planta",
+    alt: "Tablas y perfiles transformados",
+  },
+  {
+    src: "/images/products/cerramiento-poste-h-tablas.png",
+    alt: "Cerramiento con poste H y tablas",
   },
 ];
 
@@ -69,8 +69,8 @@ export default function TecnologiaPage() {
         eyebrow="Tecnología que transforma"
         title="Infraestructura y procesos para convertir materiales recuperados"
         description={`${siteConfig.name} cuenta con infraestructura industrial destinada al procesamiento y transformación de materiales recuperados.`}
-        image="/images/products/eco-postes-redondos-planta.png"
-        imageAlt="Productos transformados en planta REZINDARG"
+        image="/images/process/planta-yard-materiales.png"
+        imageAlt="Patio de planta REZINDARG"
       />
 
       <section className="section-pad">
