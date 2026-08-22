@@ -34,14 +34,14 @@ export const processSteps: ProcessStep[] = [
     order: 5,
     title: "Formulación",
     description: "Preparación de la mezcla para su transformación en nuevo material.",
-    image: "/images/process/process-extrusion-line.jpg",
+    image: "/images/products/eco-tabla-maciza.png",
   },
   {
     id: "transformacion",
     order: 6,
     title: "Moldeado / Transformación",
     description: "Conversión del material recuperado en perfiles, placas y productos.",
-    image: "/images/process/process-extrusion-line.jpg",
+    image: "/images/products/eco-postes-redondos-planta.png",
   },
   {
     id: "producto",

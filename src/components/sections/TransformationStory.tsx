@@ -20,8 +20,8 @@ const stages = [
   },
   {
     title: "Transformación",
-    image: "/images/process/process-extrusion-line.jpg",
-    alt: "Línea de transformación industrial",
+    image: "/images/products/eco-postes-redondos-planta.png",
+    alt: "Postes fabricados en planta REZINDARG",
   },
   {
     title: "Nuevo material",

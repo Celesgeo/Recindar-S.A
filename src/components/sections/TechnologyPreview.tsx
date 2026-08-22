@@ -21,8 +21,8 @@ export function TechnologyPreview() {
           <Reveal>
             <div className="relative min-h-[360px] overflow-hidden bg-petrol md:min-h-[480px]">
               <Image
-                src="/images/process/process-extrusion-line.jpg"
-                alt="Línea industrial de transformación de materiales"
+                src="/images/products/eco-postes-redondos-planta.png"
+                alt="Productos transformados en planta REZINDARG"
                 fill
                 className="object-cover"
                 sizes="(max-width:1024px) 100vw, 60vw"

@@ -14,7 +14,7 @@ export const metadata: Metadata = createMetadata({
   description:
     "Infraestructura y procesos industriales de REZINDARG para convertir materiales recuperados en nuevos recursos.",
   path: "/tecnologia",
-  image: "/images/process/process-extrusion-line.jpg",
+  image: "/images/products/eco-postes-redondos-planta.png",
 });
 
 const infrastructureNotes = [
@@ -46,8 +46,8 @@ const plantImages = [
     alt: "Panel de control industrial",
   },
   {
-    src: "/images/process/process-extrusion-line.jpg",
-    alt: "Línea de extrusión y transformación",
+    src: "/images/products/eco-tabla-maciza.png",
+    alt: "Tablas y perfiles transformados en planta",
   },
 ];
 
@@ -69,8 +69,8 @@ export default function TecnologiaPage() {
         eyebrow="Tecnología que transforma"
         title="Infraestructura y procesos para convertir materiales recuperados"
         description={`${siteConfig.name} cuenta con infraestructura industrial destinada al procesamiento y transformación de materiales recuperados.`}
-        image="/images/process/process-extrusion-line.jpg"
-        imageAlt="Línea de transformación industrial"
+        image="/images/products/eco-postes-redondos-planta.png"
+        imageAlt="Productos transformados en planta REZINDARG"
       />
 
       <section className="section-pad">
